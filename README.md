@@ -1,5 +1,5 @@
 # open-collage
-A free, open collection of high-resolution collage assets — engravings, natural history illustration, vintage photography, watercolor, medieval manuscript imagery, and printed ephemera — made to be used.
+A free, open collection of high resolution collage assets (engravings, natural history illustration, vintage photography, watercolor, medieval manuscript imagery, and printed ephemera) made to be used.
 
 Everything here is transparent PNG, ready to layer. Credit is appreciated, but not required.
 
