@@ -8,13 +8,15 @@ source adapters fetched it), the cut file, and the placement:
    "subject_type": "object", "subject": "jug", "tier": "open",
    "artistic_score": 4, "artistic_reason": "...", "tags": "...", "silhouette": "...",
    "structure": "...", "material": "...", "period": "...",
-   "source": {"src": "met" | "si", ...candidate fields...}}
+   "source": {"src": "met" | "si" | "commons", ...candidate fields...}}
 
   python3 tools/ingest.py picks.json
 
 Rights fields are built from the source record, never typed by hand:
   met  Is Public Domain must be True in MetObjects.csv, and the image record must be isOasc.
   si   the media item's usage.access must be CC0.
+  commons  the file's own extmetadata, read again by tools/commons.py rights_commons().
+           The external license is kept as it is, never reassigned.
 A pick whose source fails its check is refused.
 """
 import datetime as dt
@@ -93,7 +95,15 @@ def main():
     done = []
     for p in picks:
         s = p["source"]
-        rights = rights_met(s) if s["src"] == "met" else rights_si(s)
+        if s["src"] == "met":
+            rights = rights_met(s)
+        elif s["src"] == "si":
+            rights = rights_si(s)
+        elif s["src"] == "commons":
+            from commons import rights_commons
+            rights = rights_commons(s["page"], TODAY)
+        else:
+            raise ValueError(f"unknown source {s['src']}")
         rid = p.get("id") or next_id(p["style"], p["subject"], rows)
         tier = p.get("tier", "open")
         dest = ROOT / expected_path(tier, p["style"], p["subject_type"], rid)

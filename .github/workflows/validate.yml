@@ -13,6 +13,7 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow numpy scipy
       - run: python3 tools/validate.py
+      - run: python3 tools/tests/test_commons.py
       - name: index.json is up to date
         run: |
           python3 tools/build_index.py

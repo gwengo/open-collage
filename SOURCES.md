@@ -4,6 +4,21 @@ Checked 2026-12-08. Every asset still carries its own rights fields in `library/
 
 The harvesting machine for week 1 could reach only some hosts directly (marked in the last column). The rest are verified on paper and wait for network access.
 
+## Priority
+
+Where to look first, by what each source is best for (Gwen, Dec 8).
+
+| Source | Best material |
+|---|---|
+| Wikimedia Commons | Broadest variety. Historical and scientific imagery |
+| Biodiversity Heritage Library | Botanical plates, organisms, natural history |
+| Rijksmuseum | Historical objects, prints, decorative arts |
+| Art Institute of Chicago | Artworks, decorative objects |
+| Cleveland Museum of Art | Objects, sculpture, historical material |
+| National Gallery of Art | Prints, paintings, historical imagery |
+| Internet Archive | Historical publications and illustrations |
+| The Met, Smithsonian | Objects, specimens, prints. Most of week 1 came from here |
+
 ## Allowlist
 
 | Source | Rights statement on the file | License in `assets.csv` | Per-item check | Full-size files | Access from the harvester |
@@ -17,6 +32,7 @@ The harvesting machine for week 1 could reach only some hosts directly (marked i
 | [Biodiversity Heritage Library](https://about.biodiversitylibrary.org/?p=2882) | "Check the Copyright Status field to determine the copyright status of any given item". BHL "does not hold copyright ... and cannot grant permission" | `PDM-1.0` only when the item's Copyright Status says public domain | Copyright Status per item. Items marked "In copyright" are CC BY-NC-SA and are excluded | Page scans as JPEG 2000 | Yes. Pages and item data from the AWS open data bucket `bhl-open-data` (the dataset itself is CC0) |
 | [Wellcome Collection](https://docs.wellcomecollection.org/collections-information/lQ0fMyP8xr8hWWJiQkfl/enquiries/images-and-copyright/copyright-images) | Per item: PDM "free to use with no restrictions", CC BY "free to use with credit", CC BY-NC and CC BY-NC-ND | `PDM-1.0` or `CC-BY-4.0` only | Licence shown on the item. NC and ND items are excluded | IIIF, large | No |
 | [NYPL Digital Collections](https://digitalcollections.nypl.org/about) | "no known U.S. copyright restrictions". Requested credit "From The New York Public Library" with a link back | `PDM-1.0` | The rights statement on the item | Several sizes | No |
+| [Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia) | Each file has its own license on its description page. Commons asks reusers to verify it rather than assume every statement is right | As the file page gives it, never reassigned. `PDM-1.0`, `CC0-1.0`, `CC-BY-2.0` to `4.0`, `CC-BY-SA-2.0` to `4.0` | `tools/commons.py` reads `License`, `LicenseShortName`, `LicenseUrl`, `Artist`, `Credit`, `AttributionRequired`, `Copyrighted`, `NonFree` and `Restrictions` from the API's extmetadata. NC, ND, GFDL-only, ported CC, fair use, any restriction, or a missing author on a CC BY file is excluded. A person still opens the file page before a pick is accepted. BY-SA files are kept out of the automated collage pool | Originals on `upload.wikimedia.org` | No. Needs `commons.wikimedia.org` and `upload.wikimedia.org` |
 | [Library of Congress, Free to Use](https://data.labs.loc.gov/free-to-use/) | Item rights advisory, for example "No known restrictions on publication" | `PDM-1.0` only with that kind of advisory | Rights advisory on the item | Varies | No |
 
 ## Allowed with extra care
@@ -31,7 +47,8 @@ The harvesting machine for week 1 could reach only some hosts directly (marked i
 |---|---|
 | Open Images, Kaggle image sets | Mostly CC BY Flickr photos with uploader-supplied licences, not public domain |
 | Tumblr, Pinterest, reposts | No provenance |
-| MoMA images | MoMA's image terms do not clearly cover redistribution. The 12 Pose Modern cutouts stay in `experimental/` only |
+| Wikipedia article pages | Articles can use non-free images under editorial exceptions. Only Commons, through its API, is a source. Never scrape Wikipedia |
+| MoMA images | MoMA's image terms do not clearly cover redistribution, and a public domain work does not make every reproduction free to redistribute. The 12 Pose Modern cutouts are kept privately, outside this repository, until the terms are checked |
 | BHL items marked "In copyright" | CC BY-NC-SA, non-commercial |
 | Wellcome CC BY-NC and CC BY-NC-ND | Non-commercial or no derivatives |
 
@@ -41,5 +58,5 @@ An open access label covers the image file. It can still leave other rights. The
 
 ## What is still open
 
-- AIC, Cleveland, NGA images, Rijksmuseum, Wellcome, NYPL, Library of Congress and the Internet Archive need network access for the harvester. The audit is done on paper for them.
+- Wikimedia Commons, AIC, Cleveland, NGA images, Rijksmuseum, Wellcome, NYPL, Library of Congress and the Internet Archive need network access for the harvester. The Commons adapter is written and its rights rules are tested offline (`tools/tests/test_commons.py`), but it has not run against the live API yet. The audit is done on paper for them.
 - The Met bucket is a 2017 snapshot. Works the Met has released since then (for example Popova's textile design, object 753996) need the live Met API.
