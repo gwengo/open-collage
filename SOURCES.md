@@ -58,5 +58,8 @@ An open access label covers the image file. It can still leave other rights. The
 
 ## What is still open
 
-- Wikimedia Commons, AIC, Cleveland, NGA images, Rijksmuseum, Wellcome, NYPL, Library of Congress and the Internet Archive need network access for the harvester. The Commons adapter is written and its rights rules are tested offline (`tools/tests/test_commons.py`), but it has not run against the live API yet. The audit is done on paper for them.
+- Reachable since Dec 8, second harvest: Commons, Cleveland, the Met API, AIC, Rijksmuseum, NGA, BHL and Internet Archive.
+- Commons serves originals to bots only rarely. It answers 429 under its robot policy, so the harvester downloads the largest standard thumbnail below the original's width (3840, 1920 or 1280px) and records that file as `source_image_url`. Set `COMMONS_USER_AGENT` with contact details. The repo link is used for now.
+- AIC's API answers, but its IIIF image server refused most requests after a few dozen (403). Not used yet.
+- The Cleveland API refuses Python's default agent, so the harvester sends `open-collage-harvester/1.0`.
 - The Met bucket is a 2017 snapshot. Works the Met has released since then (for example Popova's textile design, object 753996) need the live Met API.
