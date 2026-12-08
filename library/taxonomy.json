@@ -1,0 +1,76 @@
+{
+  "styles": {
+    "engraving": "Line-based illustration made for reproduction: woodcut, etching, lithograph, pen, crosshatch",
+    "natural-history": "Scientific specimen plates and illustration: botanical, anatomy, geology, insects",
+    "photograph": "Photographic source material, roughly 1850s to 1970s, including halftone",
+    "watercolor": "Painted illustration built from wash, tone and pigment",
+    "medieval": "Pre-1600 manuscript and early printed imagery",
+    "vernacular": "Printed ephemera made for everyday use: stamps, labels, packaging, trade cards",
+    "object": "Museum photography of a three-dimensional thing (vessel, tool, mineral, shell, fossil) made to document the object itself"
+  },
+  "subject_types": [
+    "object",
+    "plant",
+    "specimen",
+    "animal",
+    "human",
+    "body_part",
+    "architecture",
+    "ephemera",
+    "texture",
+    "other"
+  ],
+  "excluded_subject_types": [
+    "human",
+    "body_part"
+  ],
+  "licenses": {
+    "PDM-1.0": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "experimental_only_licenses": [
+    "UNVERIFIED"
+  ],
+  "tiers": [
+    "open",
+    "curated",
+    "experimental"
+  ],
+  "resolution": {
+    "min_long_edge": 1500,
+    "exception_long_edge": 1000,
+    "print_long_edge": 3000
+  },
+  "max_bytes": 20000000,
+  "cut_methods": [
+    "threshold",
+    "flood",
+    "ml-birefnet",
+    "ml-isnet",
+    "ml-u2net",
+    "hand",
+    "moma-cutouts-py"
+  ],
+  "silhouette": [
+    "round",
+    "tall",
+    "wide",
+    "spiky",
+    "branching",
+    "blocky",
+    "irregular",
+    "linear"
+  ],
+  "structure": [
+    "radial",
+    "stacked",
+    "lattice",
+    "spiral",
+    "symmetric",
+    "asymmetric",
+    "clustered",
+    "hollow"
+  ]
+}

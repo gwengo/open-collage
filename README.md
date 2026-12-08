@@ -18,6 +18,7 @@ photograph/       — halftone, photographic reproduction, press photo, portrait
 watercolor/       — painted illustration, wash, hand-colored plates
 medieval/         — manuscript, illuminated, devotional, bestiary, early woodcut
 vernacular/       — ephemera, stamps, labels, packaging, trade cards
+object/           — museum photographs of three-dimensional things: vessels, tools, minerals, shells, fossils
 ```
 
 Within each folder, files are named `style-subject-number.png` — e.g. `engraving-vehicle-01.png`, `natural-history-primate-03.png`, `medieval-monster-02.png`.
@@ -58,9 +59,11 @@ Good for: digital collage, zine layout, risograph layer separation, generative a
 
 ## License
 
-[CC BY 4.0](LICENSE) — use freely, including commercially. Credit the archive if you can. Not required, but it helps other people find it.
+Each asset keeps the rights of the image it was cut from, listed on its own row in `library/assets.csv` (and in `index.json`). Most are public domain (CC0 or the Public Domain Mark), so you can use them for anything, including commercially. Where a source asks for attribution, the row gives the credit line. Credit the archive if you can. Not required, but it helps other people find it.
 
-All contributed assets must be original work or freely licensed material. By submitting, you confirm you have the right to release the asset under CC BY 4.0.
+Your own original contributions are released under [CC BY 4.0](LICENSE). Found material keeps its source's license.
+
+If you think something here shouldn't be, open an issue and it comes down while we check.
 
 ---
 

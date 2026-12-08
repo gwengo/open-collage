@@ -1,0 +1,21 @@
+# open-collage, house rules for agents
+
+This is Gwen Goins's cutout library for her collage practice. Library first, community later.
+
+- Every asset has a row in `library/assets.csv` with all eight rights fields filled from the source record itself (`library/SCHEMA.md`). Never infer a rights statement.
+- A cutout inherits its source's rights. Anything ambiguous is excluded, not flagged.
+- Only sources on the allowlist in `SOURCES.md`.
+- Minimum long edge 1,500px. 1,000px only as `exception-1000` with Gwen's approval. Below that, `experimental/` only. Never upscale.
+- No humans or body parts (`subject_type` human, body_part) in `open/` or `curated/` for now. Avoid objects whose decoration is a figurative human scene too. Animals come later.
+- Priorities: objects, botanicals, natural specimens first. Then architecture, ephemera, textures.
+- Quality beats quantity. Never pad a batch. Imperfect edges with character are fine, leftover ground, rulers, labels and halos are not.
+- `curated/` is Gwen's call only. Agents add to `open/`.
+- Never push to `main`. Work on a branch and open a pull request with a contact sheet (`tools/contact_sheet.py`).
+- Before a PR, run `python3 tools/validate.py --fix-dims`, then `python3 tools/build_index.py`, and commit both outputs.
+
+## Cutting
+
+`tools/cut.py`. Routing from the week 1 bake-off (`review/bakeoff-*.jpg`):
+- Photographed objects and specimens on any ground: `ml-birefnet`.
+- Prints, drawings, trade cards, old photographs: run `ml-birefnet` and `ml-isnet` and keep the better one per image.
+- `flood` is a fallback for a subject on a flat black or white ground. `threshold` is experimental.

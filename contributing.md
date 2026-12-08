@@ -11,7 +11,7 @@ The bar for contributing is technical, not aesthetic. If your asset meets the sp
 Assets from any source, as long as the license is clean:
 
 - **Original work** — you made it, you own it, you're releasing it under CC BY 4.0
-- **Freely licensed found material** — CC0, CC BY, or CC BY-SA sources (note the original source in your PR)
+- **Freely licensed found material** — CC0, CC BY, or CC BY-SA sources. The asset keeps its source's license (note the original source in your PR)
 - **Public domain material** — anything old enough or explicitly released (note the source)
 
 Good sources to draw from: Rijksmuseum, Biodiversity Heritage Library, NYPL Digital Collections, Wellcome Collection, Internet Archive Book Images, Smithsonian Open Access, Europeana (check license per item).
@@ -27,7 +27,7 @@ These requirements are firm. PRs that don't meet them will be sent back, not rej
 **Format**
 - PNG only
 - Transparent background (no white, no black, no color fill behind the subject)
-- RGB color mode
+- RGBA (color plus a transparent background)
 - No compression artifacts
 
 **Resolution**
@@ -52,6 +52,12 @@ medieval-monster-01.png
 watercolor-botanical-04.png
 vernacular-stamp-01.png
 ```
+
+---
+
+## Rights record
+
+Every asset needs a row in `library/assets.csv` with eight rights fields taken from the source itself: `source_institution`, `source_object_id`, `source_url`, `rights_statement`, `rights_url`, `license`, `attribution`, `rights_verified_date`. See `library/SCHEMA.md` and the source list in `SOURCES.md`. A pull request with a missing field fails the automatic check.
 
 ---
 
