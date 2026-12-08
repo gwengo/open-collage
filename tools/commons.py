@@ -28,11 +28,14 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
 API = "https://commons.wikimedia.org/w/api.php"
+# upload.wikimedia.org refuses (429) agents without contact details, per https://w.wiki/4wJS
 UA = os.environ.get("COMMONS_USER_AGENT", "open-collage-harvester/1.0 (python urllib)")
 
 # Commons extmetadata "License" code -> library license
@@ -54,11 +57,23 @@ LICENSE_URLS = {
 }
 
 
+def get(url, timeout=60, tries=6):
+    """GET with Wikimedia etiquette: one request at a time, back off on 429 and 5xx."""
+    for i in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1:
+                raise
+            wait = int(e.headers.get("Retry-After") or 0) or 5 * 2 ** i
+            time.sleep(min(wait, 120))
+
+
 def api(params):
-    q = urllib.parse.urlencode({**params, "format": "json", "formatversion": "2"})
-    req = urllib.request.Request(f"{API}?{q}", headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+    q = urllib.parse.urlencode({**params, "format": "json", "formatversion": "2", "maxlag": "5"})
+    return json.loads(get(f"{API}?{q}"))
 
 
 def text(v):
@@ -130,7 +145,7 @@ def candidate(page):
         "maker": text(meta_value(ext, "Artist")),
         "date": text(meta_value(ext, "DateTimeOriginal")),
         "description": text(meta_value(ext, "ImageDescription"))[:300],
-        "url": info.get("url", ""),
+        "url": (info.get("url", "") or "").split("?")[0],
         "w": info.get("width"),
         "h": info.get("height"),
         "mime": info.get("mime", ""),
@@ -172,9 +187,8 @@ def fetch(cands, out_dir):
         dest = out_dir / name
         if dest.exists():
             continue
-        req = urllib.request.Request(c["url"], headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=120) as r:
-            dest.write_bytes(r.read())
+        dest.write_bytes(get(c["url"], timeout=180))
+        time.sleep(1)
         c["file"] = str(dest)
         print(dest)
     return cands
