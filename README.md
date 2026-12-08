@@ -1,7 +1,7 @@
 # open-collage
 A free, open collection of high resolution collage assets (engravings, natural history illustration, vintage photography, watercolor, medieval manuscript imagery, and printed ephemera) made to be used.
 
-Everything here is transparent PNG, ready to layer. Credit is appreciated, but not required.
+Everything here is transparent PNG, ready to layer. Each image keeps its source's rights, so check its row for the credit line and any conditions.
 
 ---
 
@@ -18,9 +18,12 @@ photograph/       — halftone, photographic reproduction, press photo, portrait
 watercolor/       — painted illustration, wash, hand-colored plates
 medieval/         — manuscript, illuminated, devotional, bestiary, early woodcut
 vernacular/       — ephemera, stamps, labels, packaging, trade cards
+object/           — things made by people, sorted by the same styles: object/photograph/, object/engraving/, object/vernacular/ …
 ```
 
-Within each folder, files are named `style-subject-number.png` — e.g. `engraving-vehicle-01.png`, `natural-history-primate-03.png`, `medieval-monster-02.png`.
+Style and subject are kept apart. A photographed ceramic vessel lives in `object/photograph/`, an engraved instrument in `object/engraving/`. Minerals, shells and fossils are specimens, not objects, so a photographed one lives in `photograph/`.
+
+Within each folder, files are named `style-subject-number.png` — e.g. `engraving-vehicle-01.png`, `natural-history-primate-03.png`, `photograph-vessel-01.png`.
 
 ---
 
@@ -58,9 +61,11 @@ Good for: digital collage, zine layout, risograph layer separation, generative a
 
 ## License
 
-[CC BY 4.0](LICENSE) — use freely, including commercially. Credit the archive if you can. Not required, but it helps other people find it.
+Images retain the rights and license terms associated with their original sources. Each asset includes its own provenance and rights information, on its row in `library/assets.csv` and in `index.json`. Original contributions are licensed under [CC BY 4.0](LICENSE) unless otherwise specified.
 
-All contributed assets must be original work or freely licensed material. By submitting, you confirm you have the right to release the asset under CC BY 4.0.
+Downloading, modifying, cutting out or contributing an image does not change its underlying license. A public domain source stays public domain. A CC BY source still needs its credit line. A CC BY-SA source still carries ShareAlike, so adaptations of it must be shared under the same terms. Nothing found elsewhere is ever relicensed as CC BY 4.0.
+
+If you think something here shouldn't be, open an issue and it comes down while we check.
 
 ---
 

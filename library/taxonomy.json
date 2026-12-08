@@ -1,0 +1,95 @@
+{
+  "styles": {
+    "engraving": "Line-based illustration made for reproduction: woodcut, etching, lithograph, pen, crosshatch",
+    "natural-history": "Scientific specimen plates and illustration: botanical, anatomy, geology, insects",
+    "photograph": "Photographic source material: historical photographs and halftone (roughly 1850s to 1970s), and museum photography of objects and specimens",
+    "watercolor": "Painted illustration built from wash, tone and pigment",
+    "medieval": "Pre-1600 manuscript and early printed imagery",
+    "vernacular": "Printed ephemera made for everyday use: stamps, labels, packaging, trade cards"
+  },
+  "subject_folders": {
+    "object": "Things made by people (vessels, tools, instruments, furniture). Files with subject_type object live in tier/object/<style>/, so style and subject stay independent"
+  },
+  "subject_types": [
+    "object",
+    "plant",
+    "specimen",
+    "animal",
+    "human",
+    "body_part",
+    "architecture",
+    "ephemera",
+    "texture",
+    "other"
+  ],
+  "subject_type_notes": {
+    "specimen": "Natural material presented as a single specimen: minerals, rocks, fossils, shells, coral skeletons",
+    "animal": "A whole animal or its likeness stays animal, even when it was photographed in a scientific collection. Whether it is a specimen can become a separate attribute later",
+    "object": "Made by people. Lives under object/<style>/"
+  },
+  "excluded_subject_types": [
+    "human",
+    "body_part"
+  ],
+  "licenses": {
+    "PDM-1.0": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "CC-BY-2.0": "https://creativecommons.org/licenses/by/2.0/",
+    "CC-BY-2.5": "https://creativecommons.org/licenses/by/2.5/",
+    "CC-BY-3.0": "https://creativecommons.org/licenses/by/3.0/",
+    "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC-BY-SA-2.0": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "CC-BY-SA-2.5": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "CC-BY-SA-3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "auto_pool_excluded_licenses": [
+    "CC-BY-SA-2.0",
+    "CC-BY-SA-2.5",
+    "CC-BY-SA-3.0",
+    "CC-BY-SA-4.0"
+  ],
+  "experimental_only_licenses": [
+    "UNVERIFIED"
+  ],
+  "tiers": [
+    "open",
+    "curated",
+    "experimental"
+  ],
+  "resolution": {
+    "min_long_edge": 1500,
+    "exception_long_edge": 1000,
+    "print_long_edge": 3000
+  },
+  "max_bytes": 20000000,
+  "cut_methods": [
+    "threshold",
+    "flood",
+    "ml-birefnet",
+    "ml-isnet",
+    "ml-u2net",
+    "hand",
+    "moma-cutouts-py"
+  ],
+  "silhouette": [
+    "round",
+    "tall",
+    "wide",
+    "spiky",
+    "branching",
+    "blocky",
+    "irregular",
+    "linear"
+  ],
+  "structure": [
+    "radial",
+    "stacked",
+    "lattice",
+    "spiral",
+    "symmetric",
+    "asymmetric",
+    "clustered",
+    "hollow"
+  ]
+}
