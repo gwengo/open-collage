@@ -11,7 +11,7 @@ The bar for contributing is technical, not aesthetic. If your asset meets the sp
 Assets from any source, as long as the license is clean:
 
 - **Original work** — you made it, you own it, you're releasing it under CC BY 4.0
-- **Freely licensed found material** — CC0, CC BY, or CC BY-SA sources. The asset keeps its source's license (note the original source in your PR)
+- **Freely licensed found material** — public domain, CC0, CC BY, or CC BY-SA sources. The asset keeps its source's license, and cutting it out does not change that (note the original source in your PR)
 - **Public domain material** — anything old enough or explicitly released (note the source)
 
 Good sources to draw from: Rijksmuseum, Biodiversity Heritage Library, NYPL Digital Collections, Wellcome Collection, Internet Archive Book Images, Smithsonian Open Access, Europeana (check license per item).
