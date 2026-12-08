@@ -15,7 +15,7 @@ This is Gwen Goins's cutout library for her collage practice. Library first, com
 
 ## Cutting
 
-`tools/cut.py`. Routing from the week 1 bake-off (`review/bakeoff-*.jpg`):
+`tools/cut.py`. Routing from the week 1 bake-off (`review/2026-12-08-week1/bakeoff-*.jpg`):
 - Photographed objects and specimens on any ground: `ml-birefnet`.
 - Prints, drawings, trade cards, old photographs: run `ml-birefnet` and `ml-isnet` and keep the better one per image.
 - `flood` is a fallback for a subject on a flat black or white ground. `threshold` is experimental.

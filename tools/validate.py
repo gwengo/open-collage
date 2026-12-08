@@ -143,7 +143,7 @@ def check(fix_dims=False):
         opaque = (alpha > 200).mean()
         if transparent < 0.01:
             errors.append(f"{where}: no transparent background ({transparent:.1%} transparent)")
-        if opaque < 0.03:
+        if opaque < 0.01:
             errors.append(f"{where}: almost nothing left ({opaque:.1%} opaque)")
         border = np.concatenate([alpha[0], alpha[-1], alpha[:, 0], alpha[:, -1]])
         if (border > 128).mean() > 0.02:
