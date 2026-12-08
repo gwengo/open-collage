@@ -15,7 +15,7 @@ A row missing any of these fails validation. A cutout inherits the rights of its
 | `source_url` | The public page for that object |
 | `rights_statement` | The rights statement attached to the specific image file, quoted or summarised from the source, never inferred |
 | `rights_url` | Where that statement is published (the institution's open access policy or the object page) |
-| `license` | One of `PDM-1.0`, `CC0-1.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`. `UNVERIFIED` is allowed only in `experimental/` |
+| `license` | The source's own license, never reassigned. One of `PDM-1.0`, `CC0-1.0`, `CC-BY-2.0` to `CC-BY-4.0`, `CC-BY-SA-2.0` to `CC-BY-SA-4.0`. `UNVERIFIED` is allowed only in `experimental/`. ShareAlike files are recorded accurately and kept out of the automated collage pool for now (`auto_pool` is false in `index.json`) |
 | `attribution` | The credit line to give, even when not legally required |
 | `rights_verified_date` | `YYYY-MM-DD`, the day a person or agent last checked the statement against the source |
 
@@ -25,11 +25,11 @@ Anything ambiguous is excluded. It does not get a row.
 
 | Field | What goes in it |
 |---|---|
-| `id` | The file name without `.png`, e.g. `object-vessel-01`. Unique |
-| `path` | Path from the repo root, e.g. `open/object/object-vessel-01.png` |
+| `id` | The file name without `.png`, e.g. `photograph-vessel-01`. Unique. It names the image, never its shortcomings |
+| `path` | Path from the repo root. `tier/style/id.png`, except made things (`subject_type` object) which live in `tier/object/style/id.png`, e.g. `open/object/photograph/photograph-vessel-01.png` |
 | `tier` | `open`, `curated` or `experimental` |
-| `style` | One of the style folders. Must match the folder and the file name prefix |
-| `subject_type` | `object`, `plant`, `specimen` (shells, minerals, fossils, coral), `animal`, `human`, `body_part`, `architecture`, `ephemera`, `texture`, `other`. `human` and `body_part` are excluded from `open/` and `curated/` for now |
+| `style` | The visual treatment (engraving, natural-history, photograph, watercolor, medieval, vernacular). Must match the style folder and the file name prefix. Style and subject are independent, so a photographed vessel is style `photograph`, subject_type `object` |
+| `subject_type` | `object`, `plant`, `specimen`, `animal`, `human`, `body_part`, `architecture`, `ephemera`, `texture`, `other`. `specimen` is natural material shown as a single specimen (minerals, rocks, fossils, shells, coral skeletons). A whole animal stays `animal` even when photographed in a scientific collection. `human` and `body_part` are excluded from `open/` and `curated/` for now |
 | `subject` | One plain word used in the file name, e.g. `vessel`, `leaf`, `shell` |
 
 File names are `style-subject-NN.png`, lowercase, hyphens, two digit number.
@@ -46,8 +46,9 @@ File names are `style-subject-NN.png`, lowercase, hyphens, two digit number.
 | `cut_by` | Who or what made the cut, e.g. `claude` or `gwen` |
 | `cut_date` | `YYYY-MM-DD` |
 | `width`, `height`, `bytes` | Filled in by `tools/validate.py --fix-dims` |
-| `resolution_flag` | Empty, or `exception-1000` for a long edge between 1,000 and 1,499px |
-| `resolution_approved_by` | Who approved the exception. An exception without an approver fails in `open/` and `curated/` |
+| `resolution_exception` | Empty, or `true` for a long edge between 1,000 and 1,499px. `index.json` carries it as a boolean so nothing mistakes the file for a standard asset |
+| `exception_reason` | Why this asset is worth keeping below the floor. Required with an exception |
+| `resolution_approved_by` | Who looked at it and approved the exception. An exception without a reason or an approver fails in `open/` and `curated/` |
 | `technical_status` | `pass` or `flagged` (with the reason in `notes`) |
 
 Minimum long edge is 1,500px. 1,000px only as an approved exception. Below that, `experimental/` only. Never upscale to meet a floor.

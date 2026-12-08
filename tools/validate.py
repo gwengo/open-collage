@@ -16,7 +16,7 @@ import numpy as np
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from library import ROOT, TAXONOMY, RIGHTS_FIELDS, read_rows, write_rows, COLUMNS  # noqa: E402
+from library import ROOT, TAXONOMY, RIGHTS_FIELDS, read_rows, write_rows, COLUMNS, expected_path  # noqa: E402
 
 NAME = re.compile(r"^([a-z]+(?:-[a-z]+)*)-([a-z]+(?:-[a-z]+)*)-(\d{2,3})$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -95,8 +95,9 @@ def check(fix_dims=False):
                 errors.append(f"{where}: id must be style-subject-NN and start with '{style}-'")
             elif r.get("subject") and rid != f"{style}-{r['subject']}-{m.group(3)}":
                 errors.append(f"{where}: id does not match style '{style}' and subject '{r['subject']}'")
-            if path != f"{tier}/{style}/{rid}.png":
-                errors.append(f"{where}: path should be {tier}/{style}/{rid}.png")
+            want = expected_path(tier, style, st, rid)
+            if path != want:
+                errors.append(f"{where}: path should be {want}")
         elif not path.startswith("experimental/"):
             errors.append(f"{where}: experimental rows must live under experimental/")
         if r.get("cut_method") and r["cut_method"] not in tax["cut_methods"]:
@@ -128,10 +129,17 @@ def check(fix_dims=False):
             if long_edge < res["exception_long_edge"]:
                 errors.append(f"{where}: long edge {long_edge}px is under 1,000px, experimental/ only")
             elif long_edge < res["min_long_edge"]:
-                if r.get("resolution_flag") != "exception-1000":
-                    errors.append(f"{where}: long edge {long_edge}px is under 1,500px and not flagged exception-1000")
-                elif not r.get("resolution_approved_by"):
-                    errors.append(f"{where}: exception-1000 waits for approval (resolution_approved_by is empty)")
+                if r.get("resolution_exception") != "true":
+                    errors.append(f"{where}: long edge {long_edge}px is under 1,500px and resolution_exception is not true")
+                else:
+                    if not (r.get("exception_reason") or "").strip():
+                        errors.append(f"{where}: resolution exception has no exception_reason")
+                    if not r.get("resolution_approved_by"):
+                        errors.append(f"{where}: resolution exception waits for approval (resolution_approved_by is empty)")
+            elif r.get("resolution_exception") == "true":
+                errors.append(f"{where}: resolution_exception is true but the long edge is {long_edge}px, over the floor")
+        if r.get("resolution_exception") not in ("", "true", None):
+            errors.append(f"{where}: resolution_exception must be empty or true")
         sw, sh = r.get("source_image_width"), r.get("source_image_height")
         if sw and sh and sw.isdigit() and sh.isdigit():
             if w > int(sw) or h > int(sh):

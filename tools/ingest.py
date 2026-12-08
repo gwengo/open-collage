@@ -4,7 +4,7 @@
 Input is a JSON list of picks. Each pick names the candidate (source metadata as the
 source adapters fetched it), the cut file, and the placement:
 
-  {"cut": "path/to/cut.png", "cut_method": "ml-birefnet", "style": "object",
+  {"cut": "path/to/cut.png", "cut_method": "ml-birefnet", "style": "photograph",
    "subject_type": "object", "subject": "jug", "tier": "open",
    "artistic_score": 4, "artistic_reason": "...", "tags": "...", "silhouette": "...",
    "structure": "...", "material": "...", "period": "...",
@@ -27,7 +27,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from library import ROOT, read_rows, upsert  # noqa: E402
+from library import ROOT, read_rows, upsert, expected_path  # noqa: E402
 
 TODAY = dt.date.today().isoformat()
 CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
@@ -96,7 +96,7 @@ def main():
         rights = rights_met(s) if s["src"] == "met" else rights_si(s)
         rid = p.get("id") or next_id(p["style"], p["subject"], rows)
         tier = p.get("tier", "open")
-        dest = ROOT / tier / p["style"] / f"{rid}.png"
+        dest = ROOT / expected_path(tier, p["style"], p["subject_type"], rid)
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(p["cut"], dest)
         w, h = Image.open(dest).size
@@ -110,7 +110,8 @@ def main():
             "source_image_height": str(s.get("h", "")),
             "cut_method": p["cut_method"], "cut_by": "claude", "cut_date": TODAY,
             "width": str(w), "height": str(h),
-            "resolution_flag": "exception-1000" if max(w, h) < 1500 else "",
+            "resolution_exception": "true" if max(w, h) < 1500 else "",
+            "exception_reason": p.get("exception_reason", ""),
             "technical_status": p.get("technical_status", "pass"),
             **{k: str(p.get(k, "")) for k in ("artistic_score", "artistic_reason", "tags", "silhouette",
                                               "structure", "material", "period", "looks_like", "notes")},

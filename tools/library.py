@@ -20,7 +20,7 @@ COLUMNS = [
     *RIGHTS_FIELDS,
     "source_image_url", "source_image_width", "source_image_height",
     "cut_method", "cut_by", "cut_date", "width", "height", "bytes",
-    "resolution_flag", "resolution_approved_by", "technical_status",
+    "resolution_exception", "exception_reason", "resolution_approved_by", "technical_status",
     "artistic_score", "artistic_reason", "tags", "silhouette", "structure",
     "material", "period", "looks_like", "dominant_colors", "visual_weight", "notes",
 ]
@@ -49,3 +49,15 @@ def upsert(row, path=ASSETS):
     rows.append(row)
     rows.sort(key=lambda r: (r["tier"], r["path"]))
     write_rows(rows, path)
+
+
+def expected_path(tier, style, subject_type, rid):
+    """Where a library file lives. Made things go under object/<style>/, everything else under <style>/."""
+    if subject_type in TAXONOMY.get("subject_folders", {}):
+        return f"{tier}/{subject_type}/{style}/{rid}.png"
+    return f"{tier}/{style}/{rid}.png"
+
+
+def in_auto_pool(row):
+    """Whether the automated collage pool may use this asset. ShareAlike licenses stay out for now."""
+    return row.get("license", "") not in TAXONOMY.get("auto_pool_excluded_licenses", [])
