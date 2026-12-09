@@ -15,6 +15,7 @@ source adapters fetched it), the cut file, and the placement:
 Rights fields are built from the source record, never typed by hand:
   met  Is Public Domain must be True in MetObjects.csv, and the image record must be isOasc.
   si   the media item's usage.access must be CC0.
+  cma  share_license_status must be CC0 in the Cleveland Open Access API record.
   commons  the file's own extmetadata, read again by tools/commons.py rights_commons().
            The external license is kept as it is, never reassigned.
 A pick whose source fails its check is refused.
@@ -76,6 +77,21 @@ def rights_si(s):
     }
 
 
+def rights_cma(s):
+    if s.get("license") != "CC0":
+        raise ValueError(f"CMA {s['acc']}: share_license_status is not CC0")
+    return {
+        "source_institution": "The Cleveland Museum of Art",
+        "source_object_id": f"{s['rid']} (accession {s['acc']})",
+        "source_url": s["link"],
+        "rights_statement": "CC0. Cleveland Museum of Art Open Access, share_license_status CC0 in the object's API record",
+        "rights_url": "https://www.clevelandart.org/open-access",
+        "license": "CC0-1.0",
+        "attribution": "The Cleveland Museum of Art" + (f", {s['credit']}" if s.get("credit") else ""),
+        "rights_verified_date": TODAY,
+    }
+
+
 def next_id(style, subject, rows):
     taken = {r["id"] for r in rows}
     n = 1
@@ -99,6 +115,8 @@ def main():
             rights = rights_met(s)
         elif s["src"] == "si":
             rights = rights_si(s)
+        elif s["src"] == "cma":
+            rights = rights_cma(s)
         elif s["src"] == "commons":
             from commons import rights_commons
             rights = rights_commons(s["page"], TODAY)
