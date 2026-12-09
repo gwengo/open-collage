@@ -115,7 +115,7 @@ Good for: digital collage, zine layout, risograph layer separation, generative a
 
 ## License
 
-Images retain the rights and license terms associated with their original sources. Each asset includes its own provenance and rights information, on its row in `library/assets.csv` and in `index.json`. Original contributions are licensed under [CC BY 4.0](LICENSE) unless otherwise specified.
+Images retain the rights and license terms associated with their original sources. Each asset includes its own provenance and rights information, on its row in `library/assets.csv` and in `index.json`. Original contributions are licensed under [CC BY 4.0](LICENSE) unless otherwise specified. The code in `tools/` is under the [MIT License](tools/LICENSE).
 
 Downloading, modifying, cutting out or contributing an image does not change its underlying license. A public domain source stays public domain. A CC BY source still needs its credit line. A CC BY-SA source still carries ShareAlike, so adaptations of it must be shared under the same terms. Nothing found elsewhere is ever relicensed as CC BY 4.0.
 
