@@ -20,7 +20,7 @@ It started as the working library for [Gwen Goins](https://gwenisgoing.xyz)'s co
 
 ### Open Collage Studio
 
-A browser tool for composing collages from this library, with torn paper edges, palettes drawn from the cutouts, and an automatic composer you can steer. It is in development and will be linked here when it goes public.
+A browser tool for composing collages from this library, with torn paper edges, palettes drawn from the cutouts, and an automatic composer you can steer. It is in development and will be linked here when it goes live. The Studio will be free to use, but its composition engine is not open source. The library and the tools in this repository are.
 
 ---
 
