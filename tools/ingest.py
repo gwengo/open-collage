@@ -17,6 +17,7 @@ Rights fields are built from the source record, never typed by hand:
   si   the media item's usage.access must be CC0.
   cma  share_license_status must be CC0 in the Cleveland Open Access API record.
   aic  is_public_domain must be true in the Art Institute of Chicago API record.
+  nga  openaccess must be 1 for the image in the National Gallery of Art open data.
   commons  the file's own extmetadata, read again by tools/commons.py rights_commons().
            The external license is kept as it is, never reassigned.
 A pick whose source fails its check is refused.
@@ -108,6 +109,21 @@ def rights_aic(s):
     }
 
 
+def rights_nga(s):
+    if s.get("openaccess") != "1":
+        raise ValueError(f"NGA {s['rid']}: openaccess is not 1 in published_images.csv")
+    return {
+        "source_institution": "National Gallery of Art, Washington",
+        "source_object_id": f"{s['rid']} (accession {s['acc']})" if s.get("acc") else s["rid"],
+        "source_url": s["link"],
+        "rights_statement": "CC0. National Gallery of Art Open Access, openaccess 1 for the image in the Gallery's open data (published_images.csv)",
+        "rights_url": "https://www.nga.gov/notices/open-access-policy.html",
+        "license": "CC0-1.0",
+        "attribution": "Courtesy National Gallery of Art, Washington" + (f", {s['credit']}" if s.get("credit") else ""),
+        "rights_verified_date": TODAY,
+    }
+
+
 def next_id(style, subject, rows):
     taken = {r["id"] for r in rows}
     n = 1
@@ -135,6 +151,8 @@ def main():
             rights = rights_cma(s)
         elif s["src"] == "aic":
             rights = rights_aic(s)
+        elif s["src"] == "nga":
+            rights = rights_nga(s)
         elif s["src"] == "commons":
             from commons import rights_commons
             rights = rights_commons(s["page"], TODAY)
