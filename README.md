@@ -51,6 +51,7 @@ photograph/       — photographs, from historical prints to museum photography 
 watercolor/       — painted illustration, wash, hand-colored plates
 medieval/         — manuscript, illuminated, devotional, bestiary, early woodcut
 vernacular/       — ephemera, stamps, labels, packaging, trade cards
+drawing/          — hand drawings: chalk, graphite, charcoal, pen and ink
 object/           — things made by people, sorted by the same styles: object/photograph/, object/engraving/ …
 ```
 

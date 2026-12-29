@@ -5,7 +5,8 @@
     "photograph": "Photographic source material: historical photographs and halftone (roughly 1850s to 1970s), and museum photography of objects and specimens",
     "watercolor": "Painted illustration built from wash, tone and pigment",
     "medieval": "Pre-1600 manuscript and early printed imagery",
-    "vernacular": "Printed ephemera made for everyday use: stamps, labels, packaging, trade cards"
+    "vernacular": "Printed ephemera made for everyday use: stamps, labels, packaging, trade cards",
+    "drawing": "Unique hand drawings on paper: chalk, graphite, charcoal, pen and ink, with or without wash"
   },
   "subject_folders": {
     "object": "Things made by people (vessels, tools, instruments, furniture). Files with subject_type object live in tier/object/<style>/, so style and subject stay independent"
