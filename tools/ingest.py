@@ -16,6 +16,7 @@ Rights fields are built from the source record, never typed by hand:
   met  Is Public Domain must be True in MetObjects.csv, and the image record must be isOasc.
   si   the media item's usage.access must be CC0.
   cma  share_license_status must be CC0 in the Cleveland Open Access API record.
+  aic  is_public_domain must be true in the Art Institute of Chicago API record.
   commons  the file's own extmetadata, read again by tools/commons.py rights_commons().
            The external license is kept as it is, never reassigned.
 A pick whose source fails its check is refused.
@@ -92,6 +93,21 @@ def rights_cma(s):
     }
 
 
+def rights_aic(s):
+    if not s.get("public_domain"):
+        raise ValueError(f"AIC {s['rid']}: is_public_domain is not true")
+    return {
+        "source_institution": "The Art Institute of Chicago",
+        "source_object_id": f"{s['rid']} (reference {s['acc']})" if s.get("acc") else s["rid"],
+        "source_url": s["link"],
+        "rights_statement": "CC0. Art Institute of Chicago Open Access, is_public_domain true in the object's API record",
+        "rights_url": "https://www.artic.edu/open-access/open-access-images",
+        "license": "CC0-1.0",
+        "attribution": "The Art Institute of Chicago" + (f", {s['credit']}" if s.get("credit") else ""),
+        "rights_verified_date": TODAY,
+    }
+
+
 def next_id(style, subject, rows):
     taken = {r["id"] for r in rows}
     n = 1
@@ -117,6 +133,8 @@ def main():
             rights = rights_si(s)
         elif s["src"] == "cma":
             rights = rights_cma(s)
+        elif s["src"] == "aic":
+            rights = rights_aic(s)
         elif s["src"] == "commons":
             from commons import rights_commons
             rights = rights_commons(s["page"], TODAY)
