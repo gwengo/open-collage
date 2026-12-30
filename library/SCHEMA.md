@@ -29,7 +29,7 @@ Anything ambiguous is excluded. It does not get a row.
 | `path` | Path from the repo root. `tier/style/id.png`, except made things (`subject_type` object) which live in `tier/object/style/id.png`, e.g. `open/object/photograph/photograph-vessel-01.png` |
 | `tier` | `open`, `curated` or `experimental` |
 | `style` | The visual treatment (engraving, natural-history, photograph, watercolor, medieval, vernacular, drawing). Must match the style folder and the file name prefix. Style and subject are independent, so a photographed vessel is style `photograph`, subject_type `object` |
-| `subject_type` | `object`, `plant`, `specimen`, `animal`, `human`, `body_part`, `architecture`, `ephemera`, `texture`, `other`. `specimen` is natural material shown as a single specimen (minerals, rocks, fossils, shells, coral skeletons). A whole animal stays `animal` even when photographed in a scientific collection. `human` and `body_part` are excluded from `open/` and `curated/` for now |
+| `subject_type` | `object`, `plant`, `specimen`, `animal`, `human`, `body_part`, `architecture`, `ephemera`, `texture`, `other`. `specimen` is natural material shown as a single specimen (minerals, rocks, fossils, shells, coral skeletons). A whole animal stays `animal` even when photographed in a scientific collection. `human` is excluded from `open/` and `curated/` for now. `body_part` is limited to eyes and hands shown on their own |
 | `subject` | One plain word used in the file name, e.g. `vessel`, `leaf`, `shell` |
 
 File names are `style-subject-NN.png`, lowercase, hyphens, two digit number.
