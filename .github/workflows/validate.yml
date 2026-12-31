@@ -18,3 +18,5 @@ jobs:
         run: |
           python3 tools/build_index.py
           git diff --exit-code index.json
+      - name: browse pages are up to date
+        run: python3 tools/build_browse.py --check
