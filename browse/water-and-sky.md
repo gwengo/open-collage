@@ -2,7 +2,7 @@
 
 # Water, waves and clouds
 
-[All kinds](README.md) · 13 cutouts · [everything on one sheet](sheets/water-and-sky.jpg)
+[All kinds](README.md) · 15 cutouts · [everything on one sheet](sheets/water-and-sky.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -17,11 +17,13 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-treasure-ship-fukusa-01.png" title="Fukusa (Gift Cover)"><img src="thumbs/photograph-treasure-ship-fukusa-01.jpg" width="150" alt="Fukusa (Gift Cover)"><br>treasure ship fukusa 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-great-wave-furoshiki-01.png" title="Furoshiki (Wrapping Cloth)"><img src="thumbs/photograph-great-wave-furoshiki-01.jpg" width="150" alt="Furoshiki (Wrapping Cloth)"><br>great wave furoshiki 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-cloisonne-cranes-plaque-01.png" title="Locket Panel (3 of 4)"><img src="thumbs/photograph-cloisonne-cranes-plaque-01.jpg" width="150" alt="Locket Panel (3 of 4)"><br>cloisonne cranes plaque 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-green-gar-fish-under-shrub-01.png" title="The Green Gar Fish (Esox osseus)"><img src="thumbs/natural-history-green-gar-fish-under-shrub-01.jpg" width="150" alt="The Green Gar Fish (Esox osseus)"><br>green gar fish under shrub 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-phoenix-star-tile-01.png" title="Eight Point Star Tile with a Phoenix"><img src="thumbs/photograph-phoenix-star-tile-01.jpg" width="150" alt="Eight Point Star Tile with a Phoenix"><br>phoenix star tile 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/watercolor/watercolor-leaping-trout-01.png" title="Leaping Trout"><img src="thumbs/watercolor-leaping-trout-01.jpg" width="150" alt="Leaping Trout"><br>leaping trout 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-plovers-in-waves-tsuba-01.png" title="Sword Guard (Tsuba) with Plovers in Waves"><img src="thumbs/photograph-plovers-in-waves-tsuba-01.jpg" width="150" alt="Sword Guard (Tsuba) with Plovers in Waves"><br>plovers in waves tsuba 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/watercolor/watercolor-leaping-trout-01.png" title="Leaping Trout"><img src="thumbs/watercolor-leaping-trout-01.jpg" width="150" alt="Leaping Trout"><br>leaping trout 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-plovers-in-waves-tsuba-01.png" title="Sword Guard (Tsuba) with Plovers in Waves"><img src="thumbs/photograph-plovers-in-waves-tsuba-01.jpg" width="150" alt="Sword Guard (Tsuba) with Plovers in Waves"><br>plovers in waves tsuba 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-02.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-02.jpg" width="150" alt="Weather Vane"><br>weather vane 02</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-03.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-03.jpg" width="150" alt="Weather Vane"><br>weather vane 03</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-carved-wave-01.png" title="Wave (ramma)"><img src="thumbs/photograph-carved-wave-01.jpg" width="150" alt="Wave (ramma)"><br>carved wave 01</a><br><sub>photograph</sub></td>

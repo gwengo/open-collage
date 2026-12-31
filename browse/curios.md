@@ -2,7 +2,7 @@
 
 # Boxes, fans and curious objects
 
-[All kinds](README.md) · 32 cutouts · [everything on one sheet](sheets/curios.jpg)
+[All kinds](README.md) · 35 cutouts · [everything on one sheet](sheets/curios.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -50,6 +50,9 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hardstone-seal-01.png" title="Seal from a Writing Set"><img src="thumbs/photograph-hardstone-seal-01.jpg" width="150" alt="Seal from a Writing Set"><br>hardstone seal 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-champleve-arcade-strip-01.png" title="Plaque, probably from a Reliquary Shrine"><img src="thumbs/photograph-champleve-arcade-strip-01.jpg" width="150" alt="Plaque, probably from a Reliquary Shrine"><br>champleve arcade strip 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-champleve-lattice-strip-01.png" title="Plaque from a Reliquary Shrine"><img src="thumbs/photograph-champleve-lattice-strip-01.jpg" width="150" alt="Plaque from a Reliquary Shrine"><br>champleve lattice strip 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-champleve-palmette-strip-01.png" title="Plaque from a Reliquary Shrine"><img src="thumbs/photograph-champleve-palmette-strip-01.jpg" width="150" alt="Plaque from a Reliquary Shrine"><br>champleve palmette strip 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-trivet-01.png" title="Trivet"><img src="thumbs/photograph-trivet-01.jpg" width="150" alt="Trivet"><br>trivet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-plovers-in-waves-tsuba-01.png" title="Sword Guard (Tsuba) with Plovers in Waves"><img src="thumbs/photograph-plovers-in-waves-tsuba-01.jpg" width="150" alt="Sword Guard (Tsuba) with Plovers in Waves"><br>plovers in waves tsuba 01</a><br><sub>photograph</sub></td>
 </tr>

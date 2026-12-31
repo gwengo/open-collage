@@ -2,7 +2,7 @@
 
 # Weather vanes, carousels and toys
 
-[All kinds](README.md) · 34 cutouts · [everything on one sheet](sheets/folk-art.jpg)
+[All kinds](README.md) · 35 cutouts · [everything on one sheet](sheets/folk-art.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -43,13 +43,14 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilded-eagle-and-snake-01.png" title="Ornamental Carving: Eagle and Snake"><img src="thumbs/watercolor-gilded-eagle-and-snake-01.jpg" width="150" alt="Ornamental Carving: Eagle and Snake"><br>gilded eagle and snake 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-butterfly-weather-vane-01.png" title="Butterfly Weather Vane"><img src="thumbs/watercolor-butterfly-weather-vane-01.jpg" width="150" alt="Butterfly Weather Vane"><br>butterfly weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-fish-weather-vane-01.png" title="Fish Weather Vane"><img src="thumbs/watercolor-fish-weather-vane-01.jpg" width="150" alt="Fish Weather Vane"><br>fish weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilt-cock-weather-vane-01.png" title="Weather Vane - Cock"><img src="thumbs/watercolor-gilt-cock-weather-vane-01.jpg" width="150" alt="Weather Vane - Cock"><br>gilt cock weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-grasshopper-weather-vane-01.png" title="Grasshopper Weather Vane"><img src="thumbs/watercolor-grasshopper-weather-vane-01.jpg" width="150" alt="Grasshopper Weather Vane"><br>grasshopper weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-01.png" title="Geometric Weather Vane"><img src="thumbs/watercolor-weather-vane-01.jpg" width="150" alt="Geometric Weather Vane"><br>weather vane 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-02.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-02.jpg" width="150" alt="Weather Vane"><br>weather vane 02</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-02.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-02.jpg" width="150" alt="Weather Vane"><br>weather vane 02</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-03.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-03.jpg" width="150" alt="Weather Vane"><br>weather vane 03</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilded-weathercock-01.png" title="Gilded Weathercock"><img src="thumbs/watercolor-gilded-weathercock-01.jpg" width="150" alt="Gilded Weathercock"><br>gilded weathercock 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-fish-weathervane-01.png" title="Weather Vane (Fish)"><img src="thumbs/watercolor-fish-weathervane-01.jpg" width="150" alt="Weather Vane (Fish)"><br>fish weathervane 01</a><br><sub>watercolor</sub></td>

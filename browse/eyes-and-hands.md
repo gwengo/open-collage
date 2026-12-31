@@ -2,7 +2,7 @@
 
 # Eyes and hands
 
-[All kinds](README.md) · 8 cutouts · [everything on one sheet](sheets/eyes-and-hands.jpg)
+[All kinds](README.md) · 9 cutouts · [everything on one sheet](sheets/eyes-and-hands.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -18,5 +18,6 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gauntlet-01.png" title="Gothic Mitten Gauntlet for the Right Hand"><img src="thumbs/photograph-gauntlet-01.jpg" width="150" alt="Gothic Mitten Gauntlet for the Right Hand"><br>gauntlet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-bronze-hand-01.png" title="Detached Left Forearm and Hand of the Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"><img src="thumbs/photograph-bronze-hand-01.jpg" width="150" alt="Detached Left Forearm and Hand of the Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"><br>bronze hand 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-glass-eye-inlay-01.png" title="Amulet of a Left Eye"><img src="thumbs/photograph-glass-eye-inlay-01.jpg" width="150" alt="Amulet of a Left Eye"><br>glass eye inlay 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-wedjat-eye-ring-01.png" title="Wedjat-Eye Ring"><img src="thumbs/photograph-wedjat-eye-ring-01.jpg" width="150" alt="Wedjat-Eye Ring"><br>wedjat eye ring 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>

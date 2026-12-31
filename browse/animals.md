@@ -2,7 +2,7 @@
 
 # Animals and creatures
 
-[All kinds](README.md) · 37 cutouts · [everything on one sheet](sheets/animals.jpg)
+[All kinds](README.md) · 39 cutouts · [everything on one sheet](sheets/animals.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -43,20 +43,22 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gold-frog-pendant-01.png" title="Frog Pendant"><img src="thumbs/photograph-gold-frog-pendant-01.jpg" width="150" alt="Frog Pendant"><br>gold frog pendant 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-openwork-crocodile-pendant-01.png" title="Pendant: Crocodile"><img src="thumbs/photograph-openwork-crocodile-pendant-01.jpg" width="150" alt="Pendant: Crocodile"><br>openwork crocodile pendant 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-agate-begging-poodle-01.png" title="Begging Poodle"><img src="thumbs/photograph-agate-begging-poodle-01.jpg" width="150" alt="Begging Poodle"><br>agate begging poodle 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-agate-sleeping-puppies-01.png" title="Sleeping Puppies on a Mat"><img src="thumbs/photograph-agate-sleeping-puppies-01.jpg" width="150" alt="Sleeping Puppies on a Mat"><br>agate sleeping puppies 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-reindeer-01.png" title="Carousel Reindeer"><img src="thumbs/watercolor-carousel-reindeer-01.jpg" width="150" alt="Carousel Reindeer"><br>carousel reindeer 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-dragon-ring-01.png" title="Ring in the Form of a Dragon"><img src="thumbs/photograph-dragon-ring-01.jpg" width="150" alt="Ring in the Form of a Dragon"><br>dragon ring 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-stag-opal-ring-01.png" title="Stag with Herb Branch Mounted as a Ring"><img src="thumbs/photograph-stag-opal-ring-01.jpg" width="150" alt="Stag with Herb Branch Mounted as a Ring"><br>stag opal ring 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-stag-opal-ring-01.png" title="Stag with Herb Branch Mounted as a Ring"><img src="thumbs/photograph-stag-opal-ring-01.jpg" width="150" alt="Stag with Herb Branch Mounted as a Ring"><br>stag opal ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilded-eagle-and-snake-01.png" title="Ornamental Carving: Eagle and Snake"><img src="thumbs/watercolor-gilded-eagle-and-snake-01.jpg" width="150" alt="Ornamental Carving: Eagle and Snake"><br>gilded eagle and snake 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-lizard-on-lily-stem-01.png" title="The Lyon Lizard (Lacerta 6-lineata)"><img src="thumbs/natural-history-lizard-on-lily-stem-01.jpg" width="150" alt="The Lyon Lizard (Lacerta 6-lineata)"><br>lizard on lily stem 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-tabard-01.png" title="Feathered Tabard (Open-sided Tunic)"><img src="thumbs/photograph-feathered-tabard-01.jpg" width="150" alt="Feathered Tabard (Open-sided Tunic)"><br>feathered tabard 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-turquoise-dragon-star-tile-01.png" title="Turquoise Glazed Star-Shaped Tile with a Dragon"><img src="thumbs/photograph-turquoise-dragon-star-tile-01.jpg" width="150" alt="Turquoise Glazed Star-Shaped Tile with a Dragon"><br>turquoise dragon star tile 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-faberge-turtle-01.png" title="Turtle Bell Push"><img src="thumbs/photograph-faberge-turtle-01.jpg" width="150" alt="Turtle Bell Push"><br>faberge turtle 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-vase-04.png" title="Amphora Vase"><img src="thumbs/photograph-vase-04.jpg" width="150" alt="Amphora Vase"><br>vase 04</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-faberge-turtle-01.png" title="Turtle Bell Push"><img src="thumbs/photograph-faberge-turtle-01.jpg" width="150" alt="Turtle Bell Push"><br>faberge turtle 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-vase-04.png" title="Amphora Vase"><img src="thumbs/photograph-vase-04.jpg" width="150" alt="Amphora Vase"><br>vase 04</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-vase-05.png" title="Frogs and Lily Pads (Grenouilles et Nénuphars) Vase"><img src="thumbs/photograph-vase-05.jpg" width="150" alt="Frogs and Lily Pads (Grenouilles et Nénuphars) Vase"><br>vase 05</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-serpent-weathervane-01.png" title="Serpent Weather Vane"><img src="thumbs/watercolor-serpent-weathervane-01.jpg" width="150" alt="Serpent Weather Vane"><br>serpent weathervane 01</a><br><sub>watercolor</sub></td>
 </tr>
