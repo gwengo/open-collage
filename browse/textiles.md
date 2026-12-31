@@ -2,7 +2,7 @@
 
 # Textiles, quilts and lace
 
-[All kinds](README.md) · 66 cutouts · [everything on one sheet](sheets/textiles.jpg)
+[All kinds](README.md) · 72 cutouts · [everything on one sheet](sheets/textiles.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -15,18 +15,25 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-sampler-block-bedspread-01.png" title="Bedspread (Detail of Center)"><img src="thumbs/watercolor-sampler-block-bedspread-01.jpg" width="150" alt="Bedspread (Detail of Center)"><br>sampler block bedspread 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-double-star-quilt-block-01.png" title="Quilt - &quot;Double Star&quot;"><img src="thumbs/watercolor-double-star-quilt-block-01.jpg" width="150" alt="Quilt - &quot;Double Star&quot;"><br>double star quilt block 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-grape-friendship-quilt-block-01.png" title="Block from Friendship Quilt"><img src="thumbs/watercolor-grape-friendship-quilt-block-01.jpg" width="150" alt="Block from Friendship Quilt"><br>grape friendship quilt block 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-lone-star-quilt-block-01.png" title="Quilt Applique (Stars)"><img src="thumbs/watercolor-lone-star-quilt-block-01.jpg" width="150" alt="Quilt Applique (Stars)"><br>lone star quilt block 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-red-lion-quilt-block-01.png" title="Quilt Block &quot;Red Lion&quot;"><img src="thumbs/watercolor-red-lion-quilt-block-01.jpg" width="150" alt="Quilt Block &quot;Red Lion&quot;"><br>red lion quilt block 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-kashmir-shawl-border-01.png" title="Border of a Shawl"><img src="thumbs/photograph-kashmir-shawl-border-01.jpg" width="150" alt="Border of a Shawl"><br>kashmir shawl border 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hinggi-ikat-cloth-01.png" title="Man&#x27;s Hinggi Cloth (Warp-Ikat Mantle)"><img src="thumbs/photograph-hinggi-ikat-cloth-01.jpg" width="150" alt="Man&#x27;s Hinggi Cloth (Warp-Ikat Mantle)"><br>hinggi ikat cloth 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-red-homespun-coverlet-corner-01.png" title="Homespun Coverlet"><img src="thumbs/watercolor-red-homespun-coverlet-corner-01.jpg" width="150" alt="Homespun Coverlet"><br>red homespun coverlet corner 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hinggi-ikat-cloth-01.png" title="Man&#x27;s Hinggi Cloth (Warp-Ikat Mantle)"><img src="thumbs/photograph-hinggi-ikat-cloth-01.jpg" width="150" alt="Man&#x27;s Hinggi Cloth (Warp-Ikat Mantle)"><br>hinggi ikat cloth 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-red-homespun-coverlet-corner-01.png" title="Homespun Coverlet"><img src="thumbs/watercolor-red-homespun-coverlet-corner-01.jpg" width="150" alt="Homespun Coverlet"><br>red homespun coverlet corner 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-applique-flower-basket-coverlet-01.png" title="Coverlet (Applique) Quilt"><img src="thumbs/watercolor-applique-flower-basket-coverlet-01.jpg" width="150" alt="Coverlet (Applique) Quilt"><br>applique flower basket coverlet 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-applique-medallion-coverlet-01.png" title="Coverlet (Applique Quilt)"><img src="thumbs/watercolor-applique-medallion-coverlet-01.jpg" width="150" alt="Coverlet (Applique Quilt)"><br>applique medallion coverlet 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-blue-and-red-coverlet-01.png" title="Coverlet"><img src="thumbs/watercolor-blue-and-red-coverlet-01.jpg" width="150" alt="Coverlet"><br>blue and red coverlet 01</a><br><sub>watercolor</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-blue-and-white-coverlet-01.png" title="Coverlet"><img src="thumbs/watercolor-blue-and-white-coverlet-01.jpg" width="150" alt="Coverlet"><br>blue and white coverlet 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-bluebird-coverlet-01.png" title="Coverlet (Detail of Bluebird)"><img src="thumbs/watercolor-bluebird-coverlet-01.jpg" width="150" alt="Coverlet (Detail of Bluebird)"><br>bluebird coverlet 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-boston-town-coverlet-01.png" title="Boston Town Coverlet"><img src="thumbs/watercolor-boston-town-coverlet-01.jpg" width="150" alt="Boston Town Coverlet"><br>boston town coverlet 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-farmers-fancy-horse-coverlet-01.png" title="Coverlet Detail &quot;Farmer&#x27;s Fancy&quot;"><img src="thumbs/watercolor-farmers-fancy-horse-coverlet-01.jpg" width="150" alt="Coverlet Detail &quot;Farmer&#x27;s Fancy&quot;"><br>farmers fancy horse coverlet 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-navy-and-red-block-coverlet-01.png" title="Coverlet"><img src="thumbs/watercolor-navy-and-red-block-coverlet-01.jpg" width="150" alt="Coverlet"><br>navy and red block coverlet 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-orange-blue-overshot-coverlet-01.png" title="Coverlet"><img src="thumbs/watercolor-orange-blue-overshot-coverlet-01.jpg" width="150" alt="Coverlet"><br>orange blue overshot coverlet 01</a><br><sub>watercolor</sub></td>
@@ -85,20 +92,21 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-round-flower-sampler-01.png" title="Round Sampler"><img src="thumbs/watercolor-round-flower-sampler-01.jpg" width="150" alt="Round Sampler"><br>round flower sampler 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-pieced-pinwheel-quilt-section-01.png" title="Quilt Section"><img src="thumbs/watercolor-pieced-pinwheel-quilt-section-01.jpg" width="150" alt="Quilt Section"><br>pieced pinwheel quilt section 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-moon-shawl-01.png" title="Moon Shawl (Chand-Dar)"><img src="thumbs/photograph-moon-shawl-01.jpg" width="150" alt="Moon Shawl (Chand-Dar)"><br>moon shawl 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-double-ikat-silk-01.png" title="Fragment of Silk"><img src="thumbs/photograph-double-ikat-silk-01.jpg" width="150" alt="Fragment of Silk"><br>double ikat silk 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-crazy-quilt-square-01.png" title="Square from a &#x27;Crazy Quilt&#x27;"><img src="thumbs/photograph-crazy-quilt-square-01.jpg" width="150" alt="Square from a &#x27;Crazy Quilt&#x27;"><br>crazy quilt square 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-bukhara-velvet-ikat-strip-01.png" title="Portion of a Loom Length"><img src="thumbs/photograph-bukhara-velvet-ikat-strip-01.jpg" width="150" alt="Portion of a Loom Length"><br>bukhara velvet ikat strip 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mihrab-suzani-01.png" title="Mihrab or Jai-namaz Suzani"><img src="thumbs/photograph-mihrab-suzani-01.jpg" width="150" alt="Mihrab or Jai-namaz Suzani"><br>mihrab suzani 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mihrab-suzani-01.png" title="Mihrab or Jai-namaz Suzani"><img src="thumbs/photograph-mihrab-suzani-01.jpg" width="150" alt="Mihrab or Jai-namaz Suzani"><br>mihrab suzani 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-tabard-01.png" title="Feathered Tabard (Open-sided Tunic)"><img src="thumbs/photograph-feathered-tabard-01.jpg" width="150" alt="Feathered Tabard (Open-sided Tunic)"><br>feathered tabard 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-andean-feathered-tunic-01.png" title="Feathered Tabard or Tunic"><img src="thumbs/photograph-andean-feathered-tunic-01.jpg" width="150" alt="Feathered Tabard or Tunic"><br>andean feathered tunic 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-tunic-01.png" title="Feathered Tabard or Tunic"><img src="thumbs/photograph-feathered-tunic-01.jpg" width="150" alt="Feathered Tabard or Tunic"><br>feathered tunic 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-persian-pink-velvet-01.png" title="Fragment of Velvet"><img src="thumbs/photograph-persian-pink-velvet-01.jpg" width="150" alt="Fragment of Velvet"><br>persian pink velvet 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-red-gilt-velvet-01.png" title="Fragment of Velvet"><img src="thumbs/photograph-red-gilt-velvet-01.jpg" width="150" alt="Fragment of Velvet"><br>red gilt velvet 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-red-gilt-velvet-01.png" title="Fragment of Velvet"><img src="thumbs/photograph-red-gilt-velvet-01.jpg" width="150" alt="Fragment of Velvet"><br>red gilt velvet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mashru-zigzag-01.png" title="Fragment (Mashru: Textile made for Muslim Market)"><img src="thumbs/photograph-mashru-zigzag-01.jpg" width="150" alt="Fragment (Mashru: Textile made for Muslim Market)"><br>mashru zigzag 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>
