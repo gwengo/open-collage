@@ -25,6 +25,6 @@ Every run adds to the same open harvest pull request so `library/assets.csv` and
 4. **Cut** with `tools/cut.py` following the routing in `CLAUDE.md`. Photographed objects with `ml-birefnet`. Prints and drawings with both `ml-birefnet` and `ml-isnet`, keeping the better one.
 5. **Review every cut** on a split light and dark ground (`tools/contact_sheet.py`). Reject leftover ground, plate marks, captions, rulers, halos and missing parts. Log rejects in `library/rejects.csv` with a reason.
 6. **Ingest** with `tools/ingest.py picks.json`. Rights come from the source record only.
-7. **Check.** `python3 tools/validate.py --fix-dims`, then `python3 tools/build_index.py`. Zero errors.
+7. **Check.** `python3 tools/validate.py --fix-dims`, then `python3 tools/build_index.py`, then `python3 tools/build_browse.py`. Zero errors. Commit `browse/` with the index. The pull request check fails if it is out of date.
 8. **Contact sheet** of the day's additions in `review/<date>-daily/`.
 9. **Commit** by kind (tools, assets, validation outputs), push, and update the PR description with the day's list and sheet.

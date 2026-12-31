@@ -1,0 +1,184 @@
+{
+  "about": [
+    "The kinds of thing on the browse pages, in page order. Edit this file, then run python3 tools/build_browse.py.",
+    "A cutout joins a group when any one rule matches, so it can be in several groups. Inside a rule every key must match.",
+    "subject: a word in the subject column (blue-heron has the words blue and heron). tags: a whole tag. types: a subject_type.",
+    "not: words that keep a cutout out, checked against its subject words and its tags.",
+    "add and drop: single cutout ids, for the odd ones.",
+    "cover: up to four ids to show on the front page. Without it, four are picked across the group.",
+    "fallback: a cutout with no group at all goes to the group that lists its subject_type here."
+  ],
+  "groups": [
+    {
+      "slug": "birds",
+      "name": "Birds and feathers",
+      "cover": ["natural-history-flamingo-01", "natural-history-great-horned-owls-01", "natural-history-scarlet-macaw-01", "watercolor-peacock-feather-fan-01"],
+      "rules": [
+        {"tags": ["bird", "birds", "rooster", "parrot", "eagle", "peacock", "phoenix", "plovers", "cranes"]},
+        {"tags": ["feather", "feathers"], "not": ["vase", "arrow"]}
+      ],
+      "add": ["watercolor-bluebird-coverlet-01"]
+    },
+    {
+      "slug": "insects",
+      "name": "Insects and butterflies",
+      "rules": [
+        {"tags": ["insect", "butterfly", "moth", "beetle", "scarab", "dragonfly", "grasshopper", "cricket", "bee", "spider"]}
+      ]
+    },
+    {
+      "slug": "sea-life",
+      "name": "Fish and sea creatures",
+      "rules": [
+        {"tags": ["fish", "eel", "ray", "crab", "lobster", "crustacean", "octopus", "carp", "sea-horse", "jellyfish", "whale"]},
+        {"subject": ["snail", "urchin"]}
+      ]
+    },
+    {
+      "slug": "animals",
+      "name": "Animals and creatures",
+      "rules": [
+        {"tags": ["animal", "mammal", "reptile", "lizard", "snake", "serpent", "frog", "turtle", "dog", "horse", "cat", "cats", "deer", "stag", "elephant", "panther", "rabbit", "monkey", "creature"]},
+        {"tags": ["dragon"]},
+        {"subject": ["lion", "feline", "creature"]}
+      ],
+      "fallback": ["animal"]
+    },
+    {
+      "slug": "flowers",
+      "name": "Flowers",
+      "cover": ["natural-history-iris-01", "natural-history-sunflower-01", "watercolor-tulip-02", "natural-history-rose-07"],
+      "rules": [
+        {"types": ["plant"], "tags": ["flower", "flowers", "bouquet", "rose", "tulip", "lily", "iris", "orchid", "peony", "bellflower", "bluebell", "aconite", "auricula", "comfrey", "crinum", "crocus", "dandelion", "dillwynia", "fritillary", "bupleurum", "heath", "hyacinth", "magnolia", "mallow", "morning-glory", "ornithogalum", "pansy", "passionflower", "protea", "rhododendron", "tradescantia", "yucca", "anemone", "primrose", "lilac", "carnation", "narcissus", "sunflower", "sunflowers", "canna", "thistle", "amaryllis", "camellia"]},
+        {"subject": ["flower", "chrysanthemum", "peony", "poppy"]}
+      ],
+      "drop": ["engraving-thistle-01"]
+    },
+    {
+      "slug": "leaves-and-fruit",
+      "name": "Leaves, branches and fruit",
+      "rules": [
+        {"types": ["plant"], "tags": ["fruit", "fern", "tree", "berries", "acanthus", "seedhead", "tendril", "photogram"]},
+        {"types": ["plant"], "subject": ["leaf", "leaves", "branch", "tree", "plant", "palm"]},
+        {"subject": ["root"]}
+      ],
+      "add": ["photograph-leaf-03"],
+      "fallback": ["plant"]
+    },
+    {
+      "slug": "shells-and-minerals",
+      "name": "Shells, coral, minerals and fossils",
+      "rules": [
+        {"types": ["specimen"]},
+        {"subject": ["shell", "shells", "spondylus", "coral", "snail", "root"]}
+      ],
+      "add": ["photograph-agate-01", "photograph-rock-crystal-fish-01"],
+      "fallback": ["specimen"]
+    },
+    {
+      "slug": "cosmic",
+      "name": "Moons, planets and stars",
+      "rules": [
+        {"tags": ["cosmic", "astronomy", "moon", "planet", "comet", "sun", "nebula"]},
+        {"subject": ["star", "moon", "crescent"]}
+      ]
+    },
+    {
+      "slug": "water-and-sky",
+      "name": "Water, waves and clouds",
+      "rules": [
+        {"tags": ["water", "wave", "waves", "cloud", "clouds", "wind"], "not": ["pump"]}
+      ]
+    },
+    {
+      "slug": "eyes-and-hands",
+      "name": "Eyes and hands",
+      "rules": [
+        {"types": ["body_part"]},
+        {"subject": ["eye", "fist"]},
+        {"tags": ["hand", "fist", "lovers-eye"]}
+      ],
+      "fallback": ["body_part"]
+    },
+    {
+      "slug": "textiles",
+      "name": "Textiles, quilts and lace",
+      "rules": [
+        {"tags": ["textile", "quilt", "coverlet", "rug", "velvet", "ikat", "embroidery", "suzani", "shawl", "kimono"], "not": ["tool", "machine"]},
+        {"subject": ["lace"], "not": ["tool"]}
+      ]
+    },
+    {
+      "slug": "jewellery",
+      "name": "Jewellery, amulets and ornaments",
+      "rules": [
+        {"tags": ["jewelry", "jewellery", "pendant", "brooch", "earring", "necklace", "bracelet", "amulet", "scarab", "buckle", "headdress", "hairpin", "medal"]},
+        {"subject": ["ring", "ornament", "finial", "comb", "inlay"]}
+      ],
+      "drop": ["photograph-star-pod-ornament-01"]
+    },
+    {
+      "slug": "lamps-and-light",
+      "name": "Lamps and light",
+      "rules": [
+        {"subject": ["lamp", "shade", "candlestick", "lantern", "chandelier"]}
+      ]
+    },
+    {
+      "slug": "clocks-and-instruments",
+      "name": "Clocks, compasses and scientific instruments",
+      "rules": [
+        {"tags": ["clock", "watch", "sundial", "astrolabe", "compass", "dividers", "calipers", "scale", "scales", "microscope", "telescope", "barometer", "globe", "orrery", "goldweight"], "not": ["lamp", "plant"]}
+      ],
+      "drop": ["natural-history-dandelion-01"]
+    },
+    {
+      "slug": "tools-and-machines",
+      "name": "Tools and machines",
+      "rules": [
+        {"tags": ["tool", "machine", "lock", "key", "wrench", "hardware"], "not": ["clock", "watch", "sundial", "astrolabe", "compendium", "lamp", "microscope"]}
+      ]
+    },
+    {
+      "slug": "music",
+      "name": "Musical instruments and bells",
+      "rules": [
+        {"subject": ["harp", "lute", "lyre", "oud", "drum", "bell", "chimes", "trumpet", "rattle", "violin", "guitar", "flute", "horn"]}
+      ]
+    },
+    {
+      "slug": "vessels",
+      "name": "Vases, bowls and vessels",
+      "rules": [
+        {"subject": ["vase", "vessel", "jar", "jug", "ewer", "bowl", "cup", "bottle", "flask", "teapot", "caddy", "beaker", "goblet", "basin", "dish", "plate", "saucer", "mug", "pot", "inkwell", "askos", "censer", "basket", "urn", "sherd", "pitcher"]}
+      ],
+      "add": ["photograph-leaf-03"]
+    },
+    {
+      "slug": "architecture",
+      "name": "Architecture, tiles and carved ornament",
+      "rules": [
+        {"types": ["architecture"]},
+        {"subject": ["tile", "scroll", "wave"], "not": ["textile"]},
+        {"subject": ["panel"], "not": ["textile", "velvet"]}
+      ],
+      "add": ["photograph-star-pod-ornament-01", "engraving-leaf-01", "engraving-thistle-01", "watercolor-shell-carving-01"],
+      "fallback": ["architecture"]
+    },
+    {
+      "slug": "folk-art",
+      "name": "Weather vanes, carousels and toys",
+      "rules": [
+        {"tags": ["folk-art", "weather-vane", "weathervane", "carousel", "toy", "decoy", "chalkware"], "not": ["textile", "quilt", "coverlet", "rug", "comb"]}
+      ]
+    },
+    {
+      "slug": "curios",
+      "name": "Boxes, fans and curious objects",
+      "rules": [
+        {"subject": ["box", "case", "lid", "cabinet", "mirror", "fan", "paperweight", "egg", "seal", "palette", "trivet", "scepter", "helmet", "gauntlet", "tsuba", "fork", "comb", "candlestick"], "not": ["lock"]}
+      ],
+      "fallback": ["object", "ephemera", "other", "texture"]
+    }
+  ]
+}

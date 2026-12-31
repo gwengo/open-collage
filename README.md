@@ -26,23 +26,17 @@ A browser tool for composing collages from this library, with torn paper edges, 
 
 ## What's here
 
-As of December 2026 the library has 97 cutouts in `open/`:
+**[Browse by kind of thing](browse/README.md)**: birds, insects, sea creatures, flowers, textiles, tools, lamps, moons and planets, eyes and hands, and more. Each page shows every cutout in that group as a thumbnail that links to the full size file, and each group also has a single contact sheet.
 
-- **Objects** (59): glass, porcelain, bronze, enamel, wood, instruments, tools and vessels
-- **Plants** (16): Karl Blossfeldt's magnified plant studies, botanical engravings, Besler's hand-coloured sunflower
-- **Specimens** (14): minerals, shells, coral, fossils
-- **Architecture and ornament** (6): capitals, rosettes, panels, a rococo scroll
-- **Ephemera** (2): medals
+They come from The Metropolitan Museum of Art, the Cleveland Museum of Art, the Art Institute of Chicago, the National Gallery of Art, the Smithsonian (National Museum of Natural History, Cooper Hewitt, National Museum of American History) and Wikimedia Commons (including Rijksmuseum, Getty and Biodiversity Heritage Library scans). The full list of allowed sources, and what each one's rights statement says, is in [SOURCES.md](SOURCES.md).
 
-They come from The Metropolitan Museum of Art, the Cleveland Museum of Art, the Smithsonian (National Museum of Natural History, Cooper Hewitt, National Museum of American History) and Wikimedia Commons (including Rijksmuseum, Getty and Biodiversity Heritage Library scans). The full list of allowed sources, and what each one's rights statement says, is in [SOURCES.md](SOURCES.md).
-
-Animals and people are not in the library yet. Humans are left out on purpose for now, and animals come next.
+Whole human figures are left out on purpose for now.
 
 ---
 
 ## How it's organised
 
-Folders follow the way you browse in the middle of making something: first by the look of the image, then by what it shows.
+Folders follow the way you browse in the middle of making something: first by the look of the image, then by what it shows. To look by subject first, use the [browse pages](browse/README.md).
 
 ```
 engraving/        — woodcut, etching, lithograph, pen illustration, crosshatch
@@ -120,7 +114,7 @@ Images retain the rights and license terms associated with their original source
 
 Downloading, modifying, cutting out or contributing an image does not change its underlying license. A public domain source stays public domain. A CC BY source still needs its credit line. A CC BY-SA source still carries ShareAlike, so adaptations of it must be shared under the same terms. Nothing found elsewhere is ever relicensed as CC BY 4.0.
 
-Right now 91 cutouts are CC0, 5 are public domain (Public Domain Mark) and 1 is CC BY-SA 2.0 (`photograph-turquoise-01`). Credit is never required for the first two, but the `attribution` field gives a credit line if you want to use one, and museums appreciate it.
+As of December 31, 2026, 671 cutouts are CC0, 18 are public domain (Public Domain Mark) and 1 is CC BY-SA 2.0 (`photograph-turquoise-01`). Credit is never required for the first two, but the `attribution` field gives a credit line if you want to use one, and museums appreciate it.
 
 If you think something here shouldn't be, open an issue and it comes down while we check.
 
@@ -132,7 +126,7 @@ Read [contributing.md](contributing.md) before submitting.
 
 The short version is a transparent PNG at least 1,500px on the long edge, named to convention, placed in the right folder under `open/`, with a filled-in row in `library/assets.csv`. Open a pull request with a short note about what you're adding and where it came from. Run `python3 tools/validate.py` first, because the same check runs on your pull request.
 
-The tools in [`tools/`](tools/) are the ones used to build the library: cutting (`cut.py`), adding assets with rights taken from the source (`ingest.py`, `commons.py`), checking (`validate.py`) and making contact sheets (`contact_sheet.py`).
+The tools in [`tools/`](tools/) are the ones used to build the library: cutting (`cut.py`), adding assets with rights taken from the source (`ingest.py`, `commons.py`), checking (`validate.py`) making contact sheets (`contact_sheet.py`) and building the browse pages (`build_browse.py`).
 
 This archive is collective by design. If you have images that belong here, they belong here.
 

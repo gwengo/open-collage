@@ -14,7 +14,8 @@ This is Gwen Goins's cutout library for her collage practice. Library first, com
 - Quality beats quantity. Never pad a batch. Imperfect edges with character are fine, leftover ground, rulers, labels and halos are not.
 - `curated/` is Gwen's call only. Agents add to `open/`.
 - Never push to `main`. Work on a branch and open a pull request with a contact sheet (`tools/contact_sheet.py`).
-- Before a PR, run `python3 tools/validate.py --fix-dims`, then `python3 tools/build_index.py`, and commit both outputs.
+- Before a PR, run `python3 tools/validate.py --fix-dims`, then `python3 tools/build_index.py`, then `python3 tools/build_browse.py`, and commit all the outputs.
+- `browse/` is generated: cutouts grouped by kind of thing, with thumbnails. Never edit it by hand. Groups live in `library/browse_groups.json`, matched on `subject` and `tags`, so give every asset plain tags for what it shows (bird, insect, tool, textile).
 
 ## Cutting
 
