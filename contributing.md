@@ -73,6 +73,7 @@ open/
   watercolor/       — painted illustration, wash, hand-colored plates
   medieval/         — manuscript, illuminated, devotional, bestiary, early woodcut
   vernacular/       — ephemera, stamps, labels, packaging, trade cards
+  drawing/          — hand drawings: chalk, graphite, charcoal, pen and ink
 
 curated/            — do not submit here; assets move here after review
   (same subfolders)
@@ -110,9 +111,15 @@ Printed ephemera made for everyday use — functional, commercial, made to be di
 *In:* vintage postage stamps, apothecary labels, circus posters, seed packet illustration, matchbook covers, Victorian trade cards.
 *Out:* fine art prints made to hang on walls; editorial newspaper illustration (that's `engraving/`).
 
+**`drawing/`**
+Unique drawings made by hand on paper, not printed. Chalk, graphite, charcoal, pen and ink, sometimes with a little wash. The mark of the hand is the point: studies, sketches and finished drawings.
+*In:* red chalk plant studies, graphite sketches of leaves and thistles, pen and ink drawings, artists' sketchbook pages.
+*Out:* prints of any kind, even ones that imitate chalk (that's `engraving/`); drawings where painted colour does most of the work (that's `watercolor/`).
+
 **Hard edge cases:**
 - `natural-history/` vs `watercolor/` — ask: is the painting documentary or expressive?
 - `engraving/` vs `vernacular/` — ask: was this made for a book/newspaper, or for a commercial/functional printed object?
+- `drawing/` vs `engraving/` — ask: is this the original sheet the artist drew on, or a print made from a plate or block?
 
 ---
 
