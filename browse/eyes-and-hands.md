@@ -2,7 +2,7 @@
 
 # Eyes and hands
 
-[All kinds](README.md) · 9 cutouts · [everything on one sheet](sheets/eyes-and-hands.jpg)
+[All kinds](README.md) · 10 cutouts · [everything on one sheet](sheets/eyes-and-hands.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -12,9 +12,10 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-faience-fist-amulet-01.png" title="Amulet of a Clenched Fist"><img src="thumbs/photograph-faience-fist-amulet-01.jpg" width="150" alt="Amulet of a Clenched Fist"><br>faience fist amulet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lover-eye-brooch-01.png" title="Eye"><img src="thumbs/photograph-lover-eye-brooch-01.jpg" width="150" alt="Eye"><br>lover eye brooch 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lover-eye-brooch-02.png" title="Eye"><img src="thumbs/photograph-lover-eye-brooch-02.jpg" width="150" alt="Eye"><br>lover eye brooch 02</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-carnelian-wedjat-eye-01.png" title="Eye of Horus (Wedjat) Amulet"><img src="thumbs/photograph-carnelian-wedjat-eye-01.jpg" width="150" alt="Eye of Horus (Wedjat) Amulet"><br>carnelian wedjat eye 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-golden-eye-ducks-01.png" title="Golden-eye Duck"><img src="thumbs/natural-history-golden-eye-ducks-01.jpg" width="150" alt="Golden-eye Duck"><br>golden eye ducks 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-carnelian-wedjat-eye-01.png" title="Eye of Horus (Wedjat) Amulet"><img src="thumbs/photograph-carnelian-wedjat-eye-01.jpg" width="150" alt="Eye of Horus (Wedjat) Amulet"><br>carnelian wedjat eye 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gauntlet-01.png" title="Gothic Mitten Gauntlet for the Right Hand"><img src="thumbs/photograph-gauntlet-01.jpg" width="150" alt="Gothic Mitten Gauntlet for the Right Hand"><br>gauntlet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-bronze-hand-01.png" title="Detached Left Forearm and Hand of the Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"><img src="thumbs/photograph-bronze-hand-01.jpg" width="150" alt="Detached Left Forearm and Hand of the Cleveland Apollo: Apollo Sauroktonos (Lizard-Slayer) or Apollo the Python-Slayer"><br>bronze hand 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-glass-eye-inlay-01.png" title="Amulet of a Left Eye"><img src="thumbs/photograph-glass-eye-inlay-01.jpg" width="150" alt="Amulet of a Left Eye"><br>glass eye inlay 01</a><br><sub>photograph</sub></td>

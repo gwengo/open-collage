@@ -2,7 +2,7 @@
 
 # Fish and sea creatures
 
-[All kinds](README.md) · 33 cutouts · [everything on one sheet](sheets/sea-life.jpg)
+[All kinds](README.md) · 34 cutouts · [everything on one sheet](sheets/sea-life.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -25,31 +25,32 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-agate-fish-01.png" title="Fish"><img src="thumbs/photograph-agate-fish-01.jpg" width="150" alt="Fish"><br>agate fish 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-agate-fish-02.png" title="Fish"><img src="thumbs/photograph-agate-fish-02.jpg" width="150" alt="Fish"><br>agate fish 02</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carved-fish-01.png" title="Fish Woodcarving"><img src="thumbs/watercolor-carved-fish-01.jpg" width="150" alt="Fish Woodcarving"><br>carved fish 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-osprey-with-fish-01.png" title="Fish Hawk"><img src="thumbs/natural-history-osprey-with-fish-01.jpg" width="150" alt="Fish Hawk"><br>osprey with fish 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-rock-crystal-fish-01.png" title="Fish Gem"><img src="thumbs/photograph-rock-crystal-fish-01.jpg" width="150" alt="Fish Gem"><br>rock crystal fish 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-rock-fish-01.png" title="The Rock Fish (Perca venenosa)"><img src="thumbs/natural-history-rock-fish-01.jpg" width="150" alt="The Rock Fish (Perca venenosa)"><br>rock fish 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-rock-fish-01.png" title="The Rock Fish (Perca venenosa)"><img src="thumbs/natural-history-rock-fish-01.jpg" width="150" alt="The Rock Fish (Perca venenosa)"><br>rock fish 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-carp-in-waves-fukusa-01.png" title="Gift Cover (Fukusa) with Carp in Waves"><img src="thumbs/photograph-carp-in-waves-fukusa-01.jpg" width="150" alt="Gift Cover (Fukusa) with Carp in Waves"><br>carp in waves fukusa 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-great-wave-furoshiki-01.png" title="Furoshiki (Wrapping Cloth)"><img src="thumbs/photograph-great-wave-furoshiki-01.jpg" width="150" alt="Furoshiki (Wrapping Cloth)"><br>great wave furoshiki 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-octopus-jacket-01.png" title="Jacket with Octopus"><img src="thumbs/photograph-octopus-jacket-01.jpg" width="150" alt="Jacket with Octopus"><br>octopus jacket 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-lobster-01.png" title="Plate 44: Lobster, Two Crabs, Scallop Shells, and Other Sea Life"><img src="thumbs/natural-history-lobster-01.jpg" width="150" alt="Plate 44: Lobster, Two Crabs, Scallop Shells, and Other Sea Life"><br>lobster 01</a><br><sub>natural history</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-porgy-01.png" title="The Porgy (Sparus chrysops)"><img src="thumbs/natural-history-porgy-01.jpg" width="150" alt="The Porgy (Sparus chrysops)"><br>porgy 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-porgy-01.png" title="The Porgy (Sparus chrysops)"><img src="thumbs/natural-history-porgy-01.jpg" width="150" alt="The Porgy (Sparus chrysops)"><br>porgy 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-ray-01.png" title="Plate 30: Four Rays"><img src="thumbs/natural-history-ray-01.jpg" width="150" alt="Plate 30: Four Rays"><br>ray 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hippocampus-ring-01.png" title="Ring with Hippocampus"><img src="thumbs/photograph-hippocampus-ring-01.jpg" width="150" alt="Ring with Hippocampus"><br>hippocampus ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-six-fish-enamel-ring-01.png" title="Ring in the Form of Six Fishes"><img src="thumbs/photograph-six-fish-enamel-ring-01.jpg" width="150" alt="Ring in the Form of Six Fishes"><br>six fish enamel ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-green-gar-fish-under-shrub-01.png" title="The Green Gar Fish (Esox osseus)"><img src="thumbs/natural-history-green-gar-fish-under-shrub-01.jpg" width="150" alt="The Green Gar Fish (Esox osseus)"><br>green gar fish under shrub 01</a><br><sub>natural history</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-snail-01.png" title="Plate 61: Four Snails"><img src="thumbs/natural-history-snail-01.jpg" width="150" alt="Plate 61: Four Snails"><br>snail 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-snail-01.png" title="Plate 61: Four Snails"><img src="thumbs/natural-history-snail-01.jpg" width="150" alt="Plate 61: Four Snails"><br>snail 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-lane-snapper-01.png" title="The Lane-snapper (Sparus synagris)"><img src="thumbs/natural-history-lane-snapper-01.jpg" width="150" alt="The Lane-snapper (Sparus synagris)"><br>lane snapper 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-mangrove-snapper-01.png" title="The Mangrove Snapper (Labrus griseus)"><img src="thumbs/natural-history-mangrove-snapper-01.jpg" width="150" alt="The Mangrove Snapper (Labrus griseus)"><br>mangrove snapper 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-sole-01.png" title="The Sole (Pleuronectes lunatus)"><img src="thumbs/natural-history-sole-01.jpg" width="150" alt="The Sole (Pleuronectes lunatus)"><br>sole 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/watercolor/watercolor-leaping-trout-01.png" title="Leaping Trout"><img src="thumbs/watercolor-leaping-trout-01.jpg" width="150" alt="Leaping Trout"><br>leaping trout 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-rock-crab-underside-01.png" title="The Red Mottled Rock-crab (Cancer grapsus)"><img src="thumbs/natural-history-rock-crab-underside-01.jpg" width="150" alt="The Red Mottled Rock-crab (Cancer grapsus)"><br>rock crab underside 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-rock-crab-underside-01.png" title="The Red Mottled Rock-crab (Cancer grapsus)"><img src="thumbs/natural-history-rock-crab-underside-01.jpg" width="150" alt="The Red Mottled Rock-crab (Cancer grapsus)"><br>rock crab underside 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-urchin-01.png" title="Goniocidaris (Petalocidaris) peltata"><img src="thumbs/photograph-urchin-01.jpg" width="150" alt="Goniocidaris (Petalocidaris) peltata"><br>urchin 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-fish-weather-vane-01.png" title="Fish Weather Vane"><img src="thumbs/watercolor-fish-weather-vane-01.jpg" width="150" alt="Fish Weather Vane"><br>fish weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-fish-weathervane-01.png" title="Weather Vane (Fish)"><img src="thumbs/watercolor-fish-weathervane-01.jpg" width="150" alt="Weather Vane (Fish)"><br>fish weathervane 01</a><br><sub>watercolor</sub></td>

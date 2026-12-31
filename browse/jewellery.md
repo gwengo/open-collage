@@ -2,7 +2,7 @@
 
 # Jewellery, amulets and ornaments
 
-[All kinds](README.md) · 81 cutouts · [everything on one sheet](sheets/jewellery.jpg)
+[All kinds](README.md) · 82 cutouts · [everything on one sheet](sheets/jewellery.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -96,30 +96,31 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gold-shell-pendant-01.png" title="Shell Pendant"><img src="thumbs/photograph-gold-shell-pendant-01.jpg" width="150" alt="Shell Pendant"><br>gold shell pendant 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-openwork-crocodile-pendant-01.png" title="Pendant: Crocodile"><img src="thumbs/photograph-openwork-crocodile-pendant-01.jpg" width="150" alt="Pendant: Crocodile"><br>openwork crocodile pendant 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-spondylus-openwork-pendant-01.png" title="Circular Pendant"><img src="thumbs/photograph-spondylus-openwork-pendant-01.jpg" width="150" alt="Circular Pendant"><br>spondylus openwork pendant 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-coral-fringe-nose-ring-01.png" title="Nose Ring"><img src="thumbs/photograph-coral-fringe-nose-ring-01.jpg" width="150" alt="Nose Ring"><br>coral fringe nose ring 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-ring-necked-pheasant-01.png" title="Phasianus colchicus (Ring-necked Pheasant)"><img src="thumbs/natural-history-ring-necked-pheasant-01.jpg" width="150" alt="Phasianus colchicus (Ring-necked Pheasant)"><br>ring necked pheasant 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-coral-fringe-nose-ring-01.png" title="Nose Ring"><img src="thumbs/photograph-coral-fringe-nose-ring-01.jpg" width="150" alt="Nose Ring"><br>coral fringe nose ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-dragon-ring-01.png" title="Ring in the Form of a Dragon"><img src="thumbs/photograph-dragon-ring-01.jpg" width="150" alt="Ring in the Form of a Dragon"><br>dragon ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-green-scarab-ring-01.png" title="Scarab Ring"><img src="thumbs/photograph-green-scarab-ring-01.jpg" width="150" alt="Scarab Ring"><br>green scarab ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hippocampus-ring-01.png" title="Ring with Hippocampus"><img src="thumbs/photograph-hippocampus-ring-01.jpg" width="150" alt="Ring with Hippocampus"><br>hippocampus ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-jewelled-cluster-ring-01.png" title="Ring"><img src="thumbs/photograph-jewelled-cluster-ring-01.jpg" width="150" alt="Ring"><br>jewelled cluster ring 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-peacock-intaglio-ring-01.png" title="Peacock Ring"><img src="thumbs/photograph-peacock-intaglio-ring-01.jpg" width="150" alt="Peacock Ring"><br>peacock intaglio ring 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-peacock-intaglio-ring-01.png" title="Peacock Ring"><img src="thumbs/photograph-peacock-intaglio-ring-01.jpg" width="150" alt="Peacock Ring"><br>peacock intaglio ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-ruby-and-turquoise-spray-ring-01.png" title="Ring"><img src="thumbs/photograph-ruby-and-turquoise-spray-ring-01.jpg" width="150" alt="Ring"><br>ruby and turquoise spray ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-scarab-swivel-ring-01.png" title="Scarab Ring"><img src="thumbs/photograph-scarab-swivel-ring-01.jpg" width="150" alt="Scarab Ring"><br>scarab swivel ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-six-fish-enamel-ring-01.png" title="Ring in the Form of Six Fishes"><img src="thumbs/photograph-six-fish-enamel-ring-01.jpg" width="150" alt="Ring in the Form of Six Fishes"><br>six fish enamel ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-stag-opal-ring-01.png" title="Stag with Herb Branch Mounted as a Ring"><img src="thumbs/photograph-stag-opal-ring-01.jpg" width="150" alt="Stag with Herb Branch Mounted as a Ring"><br>stag opal ring 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-turquoise-and-pearl-ring-01.png" title="Ring"><img src="thumbs/photograph-turquoise-and-pearl-ring-01.jpg" width="150" alt="Ring"><br>turquoise and pearl ring 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-turquoise-and-pearl-ring-01.png" title="Ring"><img src="thumbs/photograph-turquoise-and-pearl-ring-01.jpg" width="150" alt="Ring"><br>turquoise and pearl ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-wedjat-eye-ring-01.png" title="Wedjat-Eye Ring"><img src="thumbs/photograph-wedjat-eye-ring-01.jpg" width="150" alt="Wedjat-Eye Ring"><br>wedjat eye ring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-blue-scarab-01.png" title="Scarab"><img src="thumbs/photograph-blue-scarab-01.jpg" width="150" alt="Scarab"><br>blue scarab 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gold-scarab-01.png" title="Scarab"><img src="thumbs/photograph-gold-scarab-01.jpg" width="150" alt="Scarab"><br>gold scarab 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-heart-scarab-01.png" title="Heart Scarab"><img src="thumbs/photograph-heart-scarab-01.jpg" width="150" alt="Heart Scarab"><br>heart scarab 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hematite-scarab-01.png" title="Scarab Amulet"><img src="thumbs/photograph-hematite-scarab-01.jpg" width="150" alt="Scarab Amulet"><br>hematite scarab 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hematite-scarab-01.png" title="Scarab Amulet"><img src="thumbs/photograph-hematite-scarab-01.jpg" width="150" alt="Scarab Amulet"><br>hematite scarab 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-seti-scarab-01.png" title="Seti I Scarab"><img src="thumbs/photograph-seti-scarab-01.jpg" width="150" alt="Seti I Scarab"><br>seti scarab 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>
