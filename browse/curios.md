@@ -2,7 +2,7 @@
 
 # Boxes, fans and curious objects
 
-[All kinds](README.md) · 32 cutouts · [everything on one sheet](sheets/curios.jpg)
+[All kinds](README.md) · 38 cutouts · [everything on one sheet](sheets/curios.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -18,38 +18,46 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-box-05.png" title="Snuff Box"><img src="thumbs/photograph-box-05.jpg" width="150" alt="Snuff Box"><br>box 05</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-box-06.png" title="Vanity Set (Nécessaire)"><img src="thumbs/photograph-box-06.jpg" width="150" alt="Vanity Set (Nécessaire)"><br>box 06</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-box-07.png" title="Covered Box"><img src="thumbs/photograph-box-07.jpg" width="150" alt="Covered Box"><br>box 07</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-peacock-enamel-cigar-box-01.png" title="Cigar Box"><img src="thumbs/photograph-peacock-enamel-cigar-box-01.jpg" width="150" alt="Cigar Box"><br>peacock enamel cigar box 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-cabinet-01.png" title="Corner Cabinet (Étagère)"><img src="thumbs/photograph-cabinet-01.jpg" width="150" alt="Corner Cabinet (Étagère)"><br>cabinet 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-candlestick-01.png" title="Pricket Candlestick"><img src="thumbs/photograph-candlestick-01.jpg" width="150" alt="Pricket Candlestick"><br>candlestick 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-candlestick-01.png" title="Pricket Candlestick"><img src="thumbs/photograph-candlestick-01.jpg" width="150" alt="Pricket Candlestick"><br>candlestick 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-candlestick-02.png" title="Candlestick (1 of 2)"><img src="thumbs/photograph-candlestick-02.jpg" width="150" alt="Candlestick (1 of 2)"><br>candlestick 02</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-case-01.png" title="Cigarette Case"><img src="thumbs/photograph-case-01.jpg" width="150" alt="Cigarette Case"><br>case 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-tortoiseshell-heart-comb-01.png" title="Tortoise Shell Comb"><img src="thumbs/watercolor-tortoiseshell-heart-comb-01.jpg" width="150" alt="Tortoise Shell Comb"><br>tortoiseshell heart comb 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-disk-01.png" title="Ceremonial Disk with Grain Pattern (Bi)"><img src="thumbs/photograph-disk-01.jpg" width="150" alt="Ceremonial Disk with Grain Pattern (Bi)"><br>disk 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lapis-easter-egg-01.png" title="Lapis Lazuli Easter Egg"><img src="thumbs/photograph-lapis-easter-egg-01.jpg" width="150" alt="Lapis Lazuli Easter Egg"><br>lapis easter egg 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lapis-easter-egg-01.png" title="Lapis Lazuli Easter Egg"><img src="thumbs/photograph-lapis-easter-egg-01.jpg" width="150" alt="Lapis Lazuli Easter Egg"><br>lapis easter egg 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lace-fan-01.png" title="Fan"><img src="thumbs/photograph-lace-fan-01.jpg" width="150" alt="Fan"><br>lace fan 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mother-of-pearl-fan-01.png" title="Fan"><img src="thumbs/photograph-mother-of-pearl-fan-01.jpg" width="150" alt="Fan"><br>mother of pearl fan 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-peacock-feather-fan-01.png" title="Peacock Feather Fan"><img src="thumbs/watercolor-peacock-feather-fan-01.jpg" width="150" alt="Peacock Feather Fan"><br>peacock feather fan 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-fork-01.png" title="Dessert fork (one of twelve)"><img src="thumbs/photograph-fork-01.jpg" width="150" alt="Dessert fork (one of twelve)"><br>fork 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-fragment-01.png" title="Fragment of an Inlay Headdress"><img src="thumbs/photograph-fragment-01.jpg" width="150" alt="Fragment of an Inlay Headdress"><br>fragment 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-fragment-01.png" title="Fragment of an Inlay Headdress"><img src="thumbs/photograph-fragment-01.jpg" width="150" alt="Fragment of an Inlay Headdress"><br>fragment 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gauntlet-01.png" title="Gothic Mitten Gauntlet for the Right Hand"><img src="thumbs/photograph-gauntlet-01.jpg" width="150" alt="Gothic Mitten Gauntlet for the Right Hand"><br>gauntlet 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-gilt-box-lid-with-gourds-01.png" title="Lid for a Box"><img src="thumbs/photograph-gilt-box-lid-with-gourds-01.jpg" width="150" alt="Lid for a Box"><br>gilt box lid with gourds 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-handle-01.png" title="Handle"><img src="thumbs/photograph-handle-01.jpg" width="150" alt="Handle"><br>handle 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-beaded-kalyeem-hat-01.png" title="Hat (Kalyeem)"><img src="thumbs/photograph-beaded-kalyeem-hat-01.jpg" width="150" alt="Hat (Kalyeem)"><br>beaded kalyeem hat 01</a><br><sub>photograph</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-helmet-01.png" title="Bronze helmet of conical shape"><img src="thumbs/photograph-helmet-01.jpg" width="150" alt="Bronze helmet of conical shape"><br>helmet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lid-01.png" title="Cover for a Box"><img src="thumbs/photograph-lid-01.jpg" width="150" alt="Cover for a Box"><br>lid 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mirror-01.png" title="Bronze mirror"><img src="thumbs/photograph-mirror-01.jpg" width="150" alt="Bronze mirror"><br>mirror 01</a><br><sub>photograph</sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-model-01.png" title="Geometric Model by A. Harry Wheeler, Two Intersecting Spherical Triangles"><img src="thumbs/photograph-model-01.jpg" width="150" alt="Geometric Model by A. Harry Wheeler, Two Intersecting Spherical Triangles"><br>model 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-palette-01.png" title="Ink Palette in the Shape of a Gourd"><img src="thumbs/photograph-palette-01.jpg" width="150" alt="Ink Palette in the Shape of a Gourd"><br>palette 01</a><br><sub>photograph</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-lily-of-the-valley-paperweight-01.png" title="Paperweight"><img src="thumbs/photograph-lily-of-the-valley-paperweight-01.jpg" width="150" alt="Paperweight"><br>lily of the valley paperweight 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-scepter-01.png" title="Scepter in the Shape of a Ruyi Fungus"><img src="thumbs/photograph-scepter-01.jpg" width="150" alt="Scepter in the Shape of a Ruyi Fungus"><br>scepter 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-hardstone-seal-01.png" title="Seal from a Writing Set"><img src="thumbs/photograph-hardstone-seal-01.jpg" width="150" alt="Seal from a Writing Set"><br>hardstone seal 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-champleve-arcade-strip-01.png" title="Plaque, probably from a Reliquary Shrine"><img src="thumbs/photograph-champleve-arcade-strip-01.jpg" width="150" alt="Plaque, probably from a Reliquary Shrine"><br>champleve arcade strip 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-champleve-lattice-strip-01.png" title="Plaque from a Reliquary Shrine"><img src="thumbs/photograph-champleve-lattice-strip-01.jpg" width="150" alt="Plaque from a Reliquary Shrine"><br>champleve lattice strip 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-champleve-palmette-strip-01.png" title="Plaque from a Reliquary Shrine"><img src="thumbs/photograph-champleve-palmette-strip-01.jpg" width="150" alt="Plaque from a Reliquary Shrine"><br>champleve palmette strip 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-trivet-01.png" title="Trivet"><img src="thumbs/photograph-trivet-01.jpg" width="150" alt="Trivet"><br>trivet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-plovers-in-waves-tsuba-01.png" title="Sword Guard (Tsuba) with Plovers in Waves"><img src="thumbs/photograph-plovers-in-waves-tsuba-01.jpg" width="150" alt="Sword Guard (Tsuba) with Plovers in Waves"><br>plovers in waves tsuba 01</a><br><sub>photograph</sub></td>
 </tr>

@@ -2,57 +2,61 @@
 
 # Moons, planets and stars
 
-[All kinds](README.md) · 35 cutouts · [everything on one sheet](sheets/cosmic.jpg)
+[All kinds](README.md) · 37 cutouts · [everything on one sheet](sheets/cosmic.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
 <table>
 <tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-astrolabe-02.png" title="Astrolabe"><img src="thumbs/photograph-astrolabe-02.jpg" width="150" alt="Astrolabe"><br>astrolabe 02</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-double-star-quilt-block-01.png" title="Quilt - &quot;Double Star&quot;"><img src="thumbs/watercolor-double-star-quilt-block-01.jpg" width="150" alt="Quilt - &quot;Double Star&quot;"><br>double star quilt block 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-lone-star-quilt-block-01.png" title="Quilt Applique (Stars)"><img src="thumbs/watercolor-lone-star-quilt-block-01.jpg" width="150" alt="Quilt Applique (Stars)"><br>lone star quilt block 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-blue-star-jacquard-coverlet-01.png" title="Coverlet"><img src="thumbs/watercolor-blue-star-jacquard-coverlet-01.jpg" width="150" alt="Coverlet"><br>blue star jacquard coverlet 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-star-of-bethlehem-coverlet-01.png" title="Applique and Patchwork Coverlet - Star of Bethelehem"><img src="thumbs/watercolor-star-of-bethlehem-coverlet-01.jpg" width="150" alt="Applique and Patchwork Coverlet - Star of Bethelehem"><br>star of bethlehem coverlet 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-tulip-star-coverlet-01.png" title="Woven Coverlet"><img src="thumbs/watercolor-tulip-star-coverlet-01.jpg" width="150" alt="Woven Coverlet"><br>tulip star coverlet 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-disc-01.png" title="Ceremonial Disc (Bi)"><img src="thumbs/photograph-disc-01.jpg" width="150" alt="Ceremonial Disc (Bi)"><br>disc 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-tulip-star-coverlet-01.png" title="Woven Coverlet"><img src="thumbs/watercolor-tulip-star-coverlet-01.jpg" width="150" alt="Woven Coverlet"><br>tulip star coverlet 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-disc-01.png" title="Ceremonial Disc (Bi)"><img src="thumbs/photograph-disc-01.jpg" width="150" alt="Ceremonial Disc (Bi)"><br>disc 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-disc-02.png" title="Perforated Disc (Pi)"><img src="thumbs/photograph-disc-02.jpg" width="150" alt="Perforated Disc (Pi)"><br>disc 02</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-crescent-earring-01.png" title="Crescent-Shaped Earring"><img src="thumbs/photograph-crescent-earring-01.jpg" width="150" alt="Crescent-Shaped Earring"><br>crescent earring 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-great-wave-furoshiki-01.png" title="Furoshiki (Wrapping Cloth)"><img src="thumbs/photograph-great-wave-furoshiki-01.jpg" width="150" alt="Furoshiki (Wrapping Cloth)"><br>great wave furoshiki 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-globe-01.png" title="Globe"><img src="thumbs/watercolor-globe-01.jpg" width="150" alt="Globe"><br>globe 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-jupiter-01.png" title="Trouvelot - Jupiter - 1880"><img src="thumbs/natural-history-jupiter-01.jpg" width="150" alt="Trouvelot - Jupiter - 1880"><br>jupiter 01</a><br><sub>natural history</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-globe-01.png" title="Globe"><img src="thumbs/watercolor-globe-01.jpg" width="150" alt="Globe"><br>globe 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-jupiter-01.png" title="Trouvelot - Jupiter - 1880"><img src="thumbs/natural-history-jupiter-01.jpg" width="150" alt="Trouvelot - Jupiter - 1880"><br>jupiter 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-mars-01.png" title="Trouvelot - The planet Mars - 1877"><img src="thumbs/natural-history-mars-01.jpg" width="150" alt="Trouvelot - The planet Mars - 1877"><br>mars 01</a><br><sub>natural history</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-half-moon-01.png" title="&quot;View of the Moon&quot;"><img src="thumbs/photograph-half-moon-01.jpg" width="150" alt="&quot;View of the Moon&quot;"><br>half moon 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-01.png" title="&quot;Full Moon&quot;"><img src="thumbs/photograph-moon-01.jpg" width="150" alt="&quot;Full Moon&quot;"><br>moon 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-02.png" title="Full Moon"><img src="thumbs/photograph-moon-02.jpg" width="150" alt="Full Moon"><br>moon 02</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-03.png" title="&quot;Full Moon&quot;"><img src="thumbs/photograph-moon-03.jpg" width="150" alt="&quot;Full Moon&quot;"><br>moon 03</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-02.png" title="Full Moon"><img src="thumbs/photograph-moon-02.jpg" width="150" alt="Full Moon"><br>moon 02</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-03.png" title="&quot;Full Moon&quot;"><img src="thumbs/photograph-moon-03.jpg" width="150" alt="&quot;Full Moon&quot;"><br>moon 03</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-04.png" title="&quot;The Moon&quot;"><img src="thumbs/photograph-moon-04.jpg" width="150" alt="&quot;The Moon&quot;"><br>moon 04</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-moon-05.png" title="&quot;Full Moon&quot;"><img src="thumbs/photograph-moon-05.jpg" width="150" alt="&quot;Full Moon&quot;"><br>moon 05</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-star-pod-ornament-01.png" title="Star-pod Fragment From the Proscenium Vault of the Garrick Theater, Chicago, Illinois"><img src="thumbs/photograph-star-pod-ornament-01.jpg" width="150" alt="Star-pod Fragment From the Proscenium Vault of the Garrick Theater, Chicago, Illinois"><br>star pod ornament 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-double-star-quilt-01.png" title="Quilt  - &quot;Double Star&quot;"><img src="thumbs/watercolor-double-star-quilt-01.jpg" width="150" alt="Quilt  - &quot;Double Star&quot;"><br>double star quilt 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-evening-star-quilt-01.png" title="Patchwork Quilt - &quot;Evening Star&quot;"><img src="thumbs/watercolor-evening-star-quilt-01.jpg" width="150" alt="Patchwork Quilt - &quot;Evening Star&quot;"><br>evening star quilt 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-double-star-quilt-01.png" title="Quilt  - &quot;Double Star&quot;"><img src="thumbs/watercolor-double-star-quilt-01.jpg" width="150" alt="Quilt  - &quot;Double Star&quot;"><br>double star quilt 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-evening-star-quilt-01.png" title="Patchwork Quilt - &quot;Evening Star&quot;"><img src="thumbs/watercolor-evening-star-quilt-01.jpg" width="150" alt="Patchwork Quilt - &quot;Evening Star&quot;"><br>evening star quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-star-and-flag-quilt-01.png" title="Star and Flag Design Quilt"><img src="thumbs/watercolor-star-and-flag-quilt-01.jpg" width="150" alt="Star and Flag Design Quilt"><br>star and flag quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-star-of-bethlehem-quilt-01.png" title="Star of Bethlehem Quilt"><img src="thumbs/watercolor-star-of-bethlehem-quilt-01.jpg" width="150" alt="Star of Bethlehem Quilt"><br>star of bethlehem quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-saturn-01.png" title="Trouvelot - The planet Saturn - 1874"><img src="thumbs/natural-history-saturn-01.jpg" width="150" alt="Trouvelot - The planet Saturn - 1874"><br>saturn 01</a><br><sub>natural history</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-moon-shawl-01.png" title="Moon Shawl (Chand-Dar)"><img src="thumbs/photograph-moon-shawl-01.jpg" width="150" alt="Moon Shawl (Chand-Dar)"><br>moon shawl 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-star-01.png" title="Headdress Ornament"><img src="thumbs/photograph-star-01.jpg" width="150" alt="Headdress Ornament"><br>star 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-moon-shawl-01.png" title="Moon Shawl (Chand-Dar)"><img src="thumbs/photograph-moon-shawl-01.jpg" width="150" alt="Moon Shawl (Chand-Dar)"><br>moon shawl 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-star-01.png" title="Headdress Ornament"><img src="thumbs/photograph-star-01.jpg" width="150" alt="Headdress Ornament"><br>star 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-compass-sundial-01.png" title="Portable Compass Sundial"><img src="thumbs/photograph-compass-sundial-01.jpg" width="150" alt="Portable Compass Sundial"><br>compass sundial 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-sundial-02.png" title="Portable Compass Sundial"><img src="thumbs/photograph-sundial-02.jpg" width="150" alt="Portable Compass Sundial"><br>sundial 02</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-sundial-03.png" title="Portable Compass Sundial"><img src="thumbs/photograph-sundial-03.jpg" width="150" alt="Portable Compass Sundial"><br>sundial 03</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-sundial-04.png" title="Portable Sundial"><img src="thumbs/photograph-sundial-04.jpg" width="150" alt="Portable Sundial"><br>sundial 04</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-sundial-01.png" title="Sun Dial"><img src="thumbs/watercolor-sundial-01.jpg" width="150" alt="Sun Dial"><br>sundial 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-sundial-04.png" title="Portable Sundial"><img src="thumbs/photograph-sundial-04.jpg" width="150" alt="Portable Sundial"><br>sundial 04</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-sundial-01.png" title="Sun Dial"><img src="thumbs/watercolor-sundial-01.jpg" width="150" alt="Sun Dial"><br>sundial 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-phoenix-star-tile-01.png" title="Eight Point Star Tile with a Phoenix"><img src="thumbs/photograph-phoenix-star-tile-01.jpg" width="150" alt="Eight Point Star Tile with a Phoenix"><br>phoenix star tile 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-turquoise-dragon-star-tile-01.png" title="Turquoise Glazed Star-Shaped Tile with a Dragon"><img src="thumbs/photograph-turquoise-dragon-star-tile-01.jpg" width="150" alt="Turquoise Glazed Star-Shaped Tile with a Dragon"><br>turquoise dragon star tile 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-twelve-point-star-tile-01.png" title="Twelve-Point Star Tile"><img src="thumbs/photograph-twelve-point-star-tile-01.jpg" width="150" alt="Twelve-Point Star Tile"><br>twelve point star tile 01</a><br><sub>photograph</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-wheel-01.png" title="Ornament - Wheel"><img src="thumbs/photograph-wheel-01.jpg" width="150" alt="Ornament - Wheel"><br>wheel 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-whorl-03.png" title="Spindle Whorl"><img src="thumbs/photograph-whorl-03.jpg" width="150" alt="Spindle Whorl"><br>whorl 03</a><br><sub>photograph</sub></td>
 </tr>

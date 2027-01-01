@@ -2,7 +2,7 @@
 
 # Weather vanes, carousels and toys
 
-[All kinds](README.md) · 34 cutouts · [everything on one sheet](sheets/folk-art.jpg)
+[All kinds](README.md) · 43 cutouts · [everything on one sheet](sheets/folk-art.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -16,41 +16,54 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carved-eagle-01.png" title="Pa. German Eagle"><img src="thumbs/watercolor-carved-eagle-01.jpg" width="150" alt="Pa. German Eagle"><br>carved eagle 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-parrot-on-ball-finial-01.png" title="Parrot"><img src="thumbs/watercolor-parrot-on-ball-finial-01.jpg" width="150" alt="Parrot"><br>parrot on ball finial 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carved-fish-01.png" title="Fish Woodcarving"><img src="thumbs/watercolor-carved-fish-01.jpg" width="150" alt="Fish Woodcarving"><br>carved fish 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carved-eagle-head-01.png" title="Eagle"><img src="thumbs/watercolor-carved-eagle-head-01.jpg" width="150" alt="Eagle"><br>carved eagle head 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-horse-01.png" title="Carousel Horse"><img src="thumbs/watercolor-carousel-horse-01.jpg" width="150" alt="Carousel Horse"><br>carousel horse 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-horse-02.png" title="Carousel Horse"><img src="thumbs/watercolor-carousel-horse-02.jpg" width="150" alt="Carousel Horse"><br>carousel horse 02</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-horse-02.png" title="Carousel Horse"><img src="thumbs/watercolor-carousel-horse-02.jpg" width="150" alt="Carousel Horse"><br>carousel horse 02</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-horse-03.png" title="Carousel Horse"><img src="thumbs/watercolor-carousel-horse-03.jpg" width="150" alt="Carousel Horse"><br>carousel horse 03</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-horse-04.png" title="Carousel Horse"><img src="thumbs/watercolor-carousel-horse-04.jpg" width="150" alt="Carousel Horse"><br>carousel horse 04</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-dappled-hobby-horse-01.png" title="Child&#x27;s Hobby Horse"><img src="thumbs/watercolor-dappled-hobby-horse-01.jpg" width="150" alt="Child&#x27;s Hobby Horse"><br>dappled hobby horse 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-red-rocking-horse-01.png" title="Rocking Horse"><img src="thumbs/watercolor-red-rocking-horse-01.jpg" width="150" alt="Rocking Horse"><br>red rocking horse 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-panthers-01.png" title="Carousel Panthers"><img src="thumbs/watercolor-carousel-panthers-01.jpg" width="150" alt="Carousel Panthers"><br>carousel panthers 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-painted-hobby-horse-01.png" title="Hobby Horse"><img src="thumbs/watercolor-painted-hobby-horse-01.jpg" width="150" alt="Hobby Horse"><br>painted hobby horse 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-red-rocking-horse-01.png" title="Rocking Horse"><img src="thumbs/watercolor-red-rocking-horse-01.jpg" width="150" alt="Rocking Horse"><br>red rocking horse 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-white-carousel-horse-01.png" title="Carousel Horse"><img src="thumbs/watercolor-white-carousel-horse-01.jpg" width="150" alt="Carousel Horse"><br>white carousel horse 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-panthers-01.png" title="Carousel Panthers"><img src="thumbs/watercolor-carousel-panthers-01.jpg" width="150" alt="Carousel Panthers"><br>carousel panthers 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carved-parrot-01.png" title="Pa. German Parrot"><img src="thumbs/watercolor-carved-parrot-01.jpg" width="150" alt="Pa. German Parrot"><br>carved parrot 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-chalkware-parrot-01.png" title="Chalkware Parrot"><img src="thumbs/watercolor-chalkware-parrot-01.jpg" width="150" alt="Chalkware Parrot"><br>chalkware parrot 01</a><br><sub>watercolor</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-spotted-carved-parrot-01.png" title="Parrot"><img src="thumbs/photograph-spotted-carved-parrot-01.jpg" width="150" alt="Parrot"><br>spotted carved parrot 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-toy-bird-on-harlequin-post-01.png" title="Pa. German Toy Bird"><img src="thumbs/watercolor-toy-bird-on-harlequin-post-01.jpg" width="150" alt="Pa. German Toy Bird"><br>toy bird on harlequin post 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carousel-reindeer-01.png" title="Carousel Reindeer"><img src="thumbs/watercolor-carousel-reindeer-01.jpg" width="150" alt="Carousel Reindeer"><br>carousel reindeer 01</a><br><sub>watercolor</sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-bellows-toy-rooster-01.png" title="Pa. German Bellows Toy Rooster"><img src="thumbs/watercolor-bellows-toy-rooster-01.jpg" width="150" alt="Pa. German Bellows Toy Rooster"><br>bellows toy rooster 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-chalkware-rooster-01.png" title="Chalkware Rooster"><img src="thumbs/watercolor-chalkware-rooster-01.jpg" width="150" alt="Chalkware Rooster"><br>chalkware rooster 01</a><br><sub>watercolor</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-chalkware-rooster-02.png" title="Chalkware Rooster"><img src="thumbs/watercolor-chalkware-rooster-02.jpg" width="150" alt="Chalkware Rooster"><br>chalkware rooster 02</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilded-rooster-01.png" title="Gilded Wooden Rooster"><img src="thumbs/watercolor-gilded-rooster-01.jpg" width="150" alt="Gilded Wooden Rooster"><br>gilded rooster 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-toy-bellows-rooster-01.png" title="Pa. German Toy Bellows Rooster"><img src="thumbs/watercolor-toy-bellows-rooster-01.jpg" width="150" alt="Pa. German Toy Bellows Rooster"><br>toy bellows rooster 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-chalkware-roosters-01.png" title="Chalkware Roosters"><img src="thumbs/watercolor-chalkware-roosters-01.jpg" width="150" alt="Chalkware Roosters"><br>chalkware roosters 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilded-eagle-and-snake-01.png" title="Ornamental Carving: Eagle and Snake"><img src="thumbs/watercolor-gilded-eagle-and-snake-01.jpg" width="150" alt="Ornamental Carving: Eagle and Snake"><br>gilded eagle and snake 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-carved-hen-on-stump-01.png" title="Carved Bird"><img src="thumbs/watercolor-carved-hen-on-stump-01.jpg" width="150" alt="Carved Bird"><br>carved hen on stump 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-butterfly-weather-vane-01.png" title="Butterfly Weather Vane"><img src="thumbs/watercolor-butterfly-weather-vane-01.jpg" width="150" alt="Butterfly Weather Vane"><br>butterfly weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-fish-weather-vane-01.png" title="Fish Weather Vane"><img src="thumbs/watercolor-fish-weather-vane-01.jpg" width="150" alt="Fish Weather Vane"><br>fish weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilt-cock-weather-vane-01.png" title="Weather Vane - Cock"><img src="thumbs/watercolor-gilt-cock-weather-vane-01.jpg" width="150" alt="Weather Vane - Cock"><br>gilt cock weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-grasshopper-weather-vane-01.png" title="Grasshopper Weather Vane"><img src="thumbs/watercolor-grasshopper-weather-vane-01.jpg" width="150" alt="Grasshopper Weather Vane"><br>grasshopper weather vane 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-01.png" title="Geometric Weather Vane"><img src="thumbs/watercolor-weather-vane-01.jpg" width="150" alt="Geometric Weather Vane"><br>weather vane 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-02.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-02.jpg" width="150" alt="Weather Vane"><br>weather vane 02</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-leaping-stag-weather-vane-01.png" title="Deer Weather Vane"><img src="thumbs/watercolor-leaping-stag-weather-vane-01.jpg" width="150" alt="Deer Weather Vane"><br>leaping stag weather vane 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-trotting-horse-weather-vane-01.png" title="Horse Weather Vane"><img src="thumbs/watercolor-trotting-horse-weather-vane-01.jpg" width="150" alt="Horse Weather Vane"><br>trotting horse weather vane 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-01.png" title="Geometric Weather Vane"><img src="thumbs/watercolor-weather-vane-01.jpg" width="150" alt="Geometric Weather Vane"><br>weather vane 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-02.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-02.jpg" width="150" alt="Weather Vane"><br>weather vane 02</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-03.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-03.jpg" width="150" alt="Weather Vane"><br>weather vane 03</a><br><sub>watercolor</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-gilded-weathercock-01.png" title="Gilded Weathercock"><img src="thumbs/watercolor-gilded-weathercock-01.jpg" width="150" alt="Gilded Weathercock"><br>gilded weathercock 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-fish-weathervane-01.png" title="Weather Vane (Fish)"><img src="thumbs/watercolor-fish-weathervane-01.jpg" width="150" alt="Weather Vane (Fish)"><br>fish weathervane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-serpent-weathervane-01.png" title="Serpent Weather Vane"><img src="thumbs/watercolor-serpent-weathervane-01.jpg" width="150" alt="Serpent Weather Vane"><br>serpent weathervane 01</a><br><sub>watercolor</sub></td>
