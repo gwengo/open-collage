@@ -2,7 +2,7 @@
 
 # Water, waves and clouds
 
-[All kinds](README.md) · 15 cutouts · [everything on one sheet](sheets/water-and-sky.jpg)
+[All kinds](README.md) · 16 cutouts · [everything on one sheet](sheets/water-and-sky.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -26,6 +26,9 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-plovers-in-waves-tsuba-01.png" title="Sword Guard (Tsuba) with Plovers in Waves"><img src="thumbs/photograph-plovers-in-waves-tsuba-01.jpg" width="150" alt="Sword Guard (Tsuba) with Plovers in Waves"><br>plovers in waves tsuba 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-02.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-02.jpg" width="150" alt="Weather Vane"><br>weather vane 02</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-weather-vane-03.png" title="Weather Vane"><img src="thumbs/watercolor-weather-vane-03.jpg" width="150" alt="Weather Vane"><br>weather vane 03</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-stencilled-dragonfly-velvet-01.png" title="Stenciled Velvet"><img src="thumbs/photograph-stencilled-dragonfly-velvet-01.jpg" width="150" alt="Stenciled Velvet"><br>stencilled dragonfly velvet 01</a><br><sub>photograph</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-carved-wave-01.png" title="Wave (ramma)"><img src="thumbs/photograph-carved-wave-01.jpg" width="150" alt="Wave (ramma)"><br>carved wave 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>

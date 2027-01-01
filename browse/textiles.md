@@ -2,7 +2,7 @@
 
 # Textiles, quilts and lace
 
-[All kinds](README.md) · 72 cutouts · [everything on one sheet](sheets/textiles.jpg)
+[All kinds](README.md) · 77 cutouts · [everything on one sheet](sheets/textiles.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -51,62 +51,69 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-green-velvet-fragment-01.png" title="Velvet Fragment"><img src="thumbs/photograph-green-velvet-fragment-01.jpg" width="150" alt="Velvet Fragment"><br>green velvet fragment 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-ikat-velvet-floral-fragment-01.png" title="Velvet Fragment"><img src="thumbs/photograph-ikat-velvet-floral-fragment-01.jpg" width="150" alt="Velvet Fragment"><br>ikat velvet floral fragment 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-voided-velvet-fragment-01.png" title="Velvet"><img src="thumbs/photograph-voided-velvet-fragment-01.jpg" width="150" alt="Velvet"><br>voided velvet fragment 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-carp-in-waves-fukusa-01.png" title="Gift Cover (Fukusa) with Carp in Waves"><img src="thumbs/photograph-carp-in-waves-fukusa-01.jpg" width="150" alt="Gift Cover (Fukusa) with Carp in Waves"><br>carp in waves fukusa 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-treasure-ship-fukusa-01.png" title="Fukusa (Gift Cover)"><img src="thumbs/photograph-treasure-ship-fukusa-01.jpg" width="150" alt="Fukusa (Gift Cover)"><br>treasure ship fukusa 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-cranes-furoshiki-01.png" title="Furoshiki (Wrapping Cloth)"><img src="thumbs/photograph-cranes-furoshiki-01.jpg" width="150" alt="Furoshiki (Wrapping Cloth)"><br>cranes furoshiki 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-cranes-furoshiki-01.png" title="Furoshiki (Wrapping Cloth)"><img src="thumbs/photograph-cranes-furoshiki-01.jpg" width="150" alt="Furoshiki (Wrapping Cloth)"><br>cranes furoshiki 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-great-wave-furoshiki-01.png" title="Furoshiki (Wrapping Cloth)"><img src="thumbs/photograph-great-wave-furoshiki-01.jpg" width="150" alt="Furoshiki (Wrapping Cloth)"><br>great wave furoshiki 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-bukhara-ikat-wall-hanging-01.png" title="Wall hanging (pardah)"><img src="thumbs/photograph-bukhara-ikat-wall-hanging-01.jpg" width="150" alt="Wall hanging (pardah)"><br>bukhara ikat wall hanging 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-ikat-hanging-01.png" title="Wall Hanging (pardah)"><img src="thumbs/photograph-ikat-hanging-01.jpg" width="150" alt="Wall Hanging (pardah)"><br>ikat hanging 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-ikat-hanging-02.png" title="Wall hanging (pardah)"><img src="thumbs/photograph-ikat-hanging-02.jpg" width="150" alt="Wall hanging (pardah)"><br>ikat hanging 02</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-hooked-rug-horse-01.png" title="Hooked Rug with Horse"><img src="thumbs/watercolor-hooked-rug-horse-01.jpg" width="150" alt="Hooked Rug with Horse"><br>hooked rug horse 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-velvet-ikat-01.png" title="Length of silk velvet ikat"><img src="thumbs/photograph-velvet-ikat-01.jpg" width="150" alt="Length of silk velvet ikat"><br>velvet ikat 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-hooked-rug-horse-01.png" title="Hooked Rug with Horse"><img src="thumbs/watercolor-hooked-rug-horse-01.jpg" width="150" alt="Hooked Rug with Horse"><br>hooked rug horse 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-velvet-ikat-01.png" title="Length of silk velvet ikat"><img src="thumbs/photograph-velvet-ikat-01.jpg" width="150" alt="Length of silk velvet ikat"><br>velvet ikat 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-octopus-jacket-01.png" title="Jacket with Octopus"><img src="thumbs/photograph-octopus-jacket-01.jpg" width="150" alt="Jacket with Octopus"><br>octopus jacket 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-iris-summer-kimono-01.png" title="Summer Kimono (Hitoe)"><img src="thumbs/photograph-iris-summer-kimono-01.jpg" width="150" alt="Summer Kimono (Hitoe)"><br>iris summer kimono 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-bird-border-lace-01.png" title="Fragment of a Border with Standing and Seated Birds Amidst Vegetation"><img src="thumbs/photograph-bird-border-lace-01.jpg" width="150" alt="Fragment of a Border with Standing and Seated Birds Amidst Vegetation"><br>bird border lace 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-panel-01.png" title="Feathered Panel"><img src="thumbs/photograph-feathered-panel-01.jpg" width="150" alt="Feathered Panel"><br>feathered panel 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-velvet-chasuble-panel-01.png" title="Portion of a Chasuble"><img src="thumbs/photograph-velvet-chasuble-panel-01.jpg" width="150" alt="Portion of a Chasuble"><br>velvet chasuble panel 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-panel-01.png" title="Feathered Panel"><img src="thumbs/photograph-feathered-panel-01.jpg" width="150" alt="Feathered Panel"><br>feathered panel 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-velvet-chasuble-panel-01.png" title="Portion of a Chasuble"><img src="thumbs/photograph-velvet-chasuble-panel-01.jpg" width="150" alt="Portion of a Chasuble"><br>velvet chasuble panel 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-woolen-parrot-01.png" title="Woolen Parrot"><img src="thumbs/watercolor-woolen-parrot-01.jpg" width="150" alt="Woolen Parrot"><br>woolen parrot 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-double-star-quilt-01.png" title="Quilt  - &quot;Double Star&quot;"><img src="thumbs/watercolor-double-star-quilt-01.jpg" width="150" alt="Quilt  - &quot;Double Star&quot;"><br>double star quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-evening-star-quilt-01.png" title="Patchwork Quilt - &quot;Evening Star&quot;"><img src="thumbs/watercolor-evening-star-quilt-01.jpg" width="150" alt="Patchwork Quilt - &quot;Evening Star&quot;"><br>evening star quilt 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-hexagon-flower-garden-quilt-01.png" title="Quilt"><img src="thumbs/watercolor-hexagon-flower-garden-quilt-01.jpg" width="150" alt="Quilt"><br>hexagon flower garden quilt 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-hexagon-silk-quilt-01.png" title="Silk Quilt (Hexagonal Pattern)"><img src="thumbs/watercolor-hexagon-silk-quilt-01.jpg" width="150" alt="Silk Quilt (Hexagonal Pattern)"><br>hexagon silk quilt 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-hexagon-flower-garden-quilt-01.png" title="Quilt"><img src="thumbs/watercolor-hexagon-flower-garden-quilt-01.jpg" width="150" alt="Quilt"><br>hexagon flower garden quilt 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-hexagon-silk-quilt-01.png" title="Silk Quilt (Hexagonal Pattern)"><img src="thumbs/watercolor-hexagon-silk-quilt-01.jpg" width="150" alt="Silk Quilt (Hexagonal Pattern)"><br>hexagon silk quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-log-cabin-quilt-01.png" title="Quilt"><img src="thumbs/watercolor-log-cabin-quilt-01.jpg" width="150" alt="Quilt"><br>log cabin quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-octagon-rings-quilt-01.png" title="Patchwork Quilt"><img src="thumbs/watercolor-octagon-rings-quilt-01.jpg" width="150" alt="Patchwork Quilt"><br>octagon rings quilt 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-star-and-flag-quilt-01.png" title="Star and Flag Design Quilt"><img src="thumbs/watercolor-star-and-flag-quilt-01.jpg" width="150" alt="Star and Flag Design Quilt"><br>star and flag quilt 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-star-of-bethlehem-quilt-01.png" title="Star of Bethlehem Quilt"><img src="thumbs/watercolor-star-of-bethlehem-quilt-01.jpg" width="150" alt="Star of Bethlehem Quilt"><br>star of bethlehem quilt 01</a><br><sub>watercolor</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-bouquet-hooked-rug-01.png" title="Hooked Rug"><img src="thumbs/watercolor-bouquet-hooked-rug-01.jpg" width="150" alt="Hooked Rug"><br>bouquet hooked rug 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-star-of-bethlehem-quilt-01.png" title="Star of Bethlehem Quilt"><img src="thumbs/watercolor-star-of-bethlehem-quilt-01.jpg" width="150" alt="Star of Bethlehem Quilt"><br>star of bethlehem quilt 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-velvet-ikat-munisak-robe-01.png" title="Woman’s Robe (munisak)"><img src="thumbs/photograph-velvet-ikat-munisak-robe-01.jpg" width="150" alt="Woman’s Robe (munisak)"><br>velvet ikat munisak robe 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-bouquet-hooked-rug-01.png" title="Hooked Rug"><img src="thumbs/watercolor-bouquet-hooked-rug-01.jpg" width="150" alt="Hooked Rug"><br>bouquet hooked rug 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-geometric-hooked-rug-01.png" title="Hooked Rug"><img src="thumbs/watercolor-geometric-hooked-rug-01.jpg" width="150" alt="Hooked Rug"><br>geometric hooked rug 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-scroll-hooked-rug-01.png" title="Hooked Rug"><img src="thumbs/watercolor-scroll-hooked-rug-01.jpg" width="150" alt="Hooked Rug"><br>scroll hooked rug 01</a><br><sub>watercolor</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-squares-hooked-rug-01.png" title="Hooked Rug"><img src="thumbs/watercolor-squares-hooked-rug-01.jpg" width="150" alt="Hooked Rug"><br>squares hooked rug 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-stepped-border-hooked-rug-01.png" title="Hooked Rug"><img src="thumbs/watercolor-stepped-border-hooked-rug-01.jpg" width="150" alt="Hooked Rug"><br>stepped border hooked rug 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-round-flower-sampler-01.png" title="Round Sampler"><img src="thumbs/watercolor-round-flower-sampler-01.jpg" width="150" alt="Round Sampler"><br>round flower sampler 01</a><br><sub>watercolor</sub></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-pieced-pinwheel-quilt-section-01.png" title="Quilt Section"><img src="thumbs/watercolor-pieced-pinwheel-quilt-section-01.jpg" width="150" alt="Quilt Section"><br>pieced pinwheel quilt section 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-moon-shawl-01.png" title="Moon Shawl (Chand-Dar)"><img src="thumbs/photograph-moon-shawl-01.jpg" width="150" alt="Moon Shawl (Chand-Dar)"><br>moon shawl 01</a><br><sub>photograph</sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-double-ikat-silk-01.png" title="Fragment of Silk"><img src="thumbs/photograph-double-ikat-silk-01.jpg" width="150" alt="Fragment of Silk"><br>double ikat silk 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-crazy-quilt-square-01.png" title="Square from a &#x27;Crazy Quilt&#x27;"><img src="thumbs/photograph-crazy-quilt-square-01.jpg" width="150" alt="Square from a &#x27;Crazy Quilt&#x27;"><br>crazy quilt square 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-bukhara-velvet-ikat-strip-01.png" title="Portion of a Loom Length"><img src="thumbs/photograph-bukhara-velvet-ikat-strip-01.jpg" width="150" alt="Portion of a Loom Length"><br>bukhara velvet ikat strip 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-embroidered-khalat-surcoat-01.png" title="Man&#x27;s surcoat (khalat)"><img src="thumbs/photograph-embroidered-khalat-surcoat-01.jpg" width="150" alt="Man&#x27;s surcoat (khalat)"><br>embroidered khalat surcoat 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mihrab-suzani-01.png" title="Mihrab or Jai-namaz Suzani"><img src="thumbs/photograph-mihrab-suzani-01.jpg" width="150" alt="Mihrab or Jai-namaz Suzani"><br>mihrab suzani 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mihrab-suzani-01.png" title="Mihrab or Jai-namaz Suzani"><img src="thumbs/photograph-mihrab-suzani-01.jpg" width="150" alt="Mihrab or Jai-namaz Suzani"><br>mihrab suzani 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-tabard-01.png" title="Feathered Tabard (Open-sided Tunic)"><img src="thumbs/photograph-feathered-tabard-01.jpg" width="150" alt="Feathered Tabard (Open-sided Tunic)"><br>feathered tabard 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-andean-feathered-tunic-01.png" title="Feathered Tabard or Tunic"><img src="thumbs/photograph-andean-feathered-tunic-01.jpg" width="150" alt="Feathered Tabard or Tunic"><br>andean feathered tunic 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-tunic-01.png" title="Feathered Tabard or Tunic"><img src="thumbs/photograph-feathered-tunic-01.jpg" width="150" alt="Feathered Tabard or Tunic"><br>feathered tunic 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-persian-pink-velvet-01.png" title="Fragment of Velvet"><img src="thumbs/photograph-persian-pink-velvet-01.jpg" width="150" alt="Fragment of Velvet"><br>persian pink velvet 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-red-gilt-velvet-01.png" title="Fragment of Velvet"><img src="thumbs/photograph-red-gilt-velvet-01.jpg" width="150" alt="Fragment of Velvet"><br>red gilt velvet 01</a><br><sub>photograph</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-red-gilt-velvet-01.png" title="Fragment of Velvet"><img src="thumbs/photograph-red-gilt-velvet-01.jpg" width="150" alt="Fragment of Velvet"><br>red gilt velvet 01</a><br><sub>photograph</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-stencilled-dragonfly-velvet-01.png" title="Stenciled Velvet"><img src="thumbs/photograph-stencilled-dragonfly-velvet-01.jpg" width="150" alt="Stenciled Velvet"><br>stencilled dragonfly velvet 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-mashru-zigzag-01.png" title="Fragment (Mashru: Textile made for Muslim Market)"><img src="thumbs/photograph-mashru-zigzag-01.jpg" width="150" alt="Fragment (Mashru: Textile made for Muslim Market)"><br>mashru zigzag 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>

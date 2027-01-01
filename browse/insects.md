@@ -2,7 +2,7 @@
 
 # Insects and butterflies
 
-[All kinds](README.md) · 28 cutouts · [everything on one sheet](sheets/insects.jpg)
+[All kinds](README.md) · 29 cutouts · [everything on one sheet](sheets/insects.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -46,5 +46,6 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-seti-scarab-01.png" title="Seti I Scarab"><img src="thumbs/photograph-seti-scarab-01.jpg" width="150" alt="Seti I Scarab"><br>seti scarab 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-butterfly-weather-vane-01.png" title="Butterfly Weather Vane"><img src="thumbs/watercolor-butterfly-weather-vane-01.jpg" width="150" alt="Butterfly Weather Vane"><br>butterfly weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-grasshopper-weather-vane-01.png" title="Grasshopper Weather Vane"><img src="thumbs/watercolor-grasshopper-weather-vane-01.jpg" width="150" alt="Grasshopper Weather Vane"><br>grasshopper weather vane 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-stencilled-dragonfly-velvet-01.png" title="Stenciled Velvet"><img src="thumbs/photograph-stencilled-dragonfly-velvet-01.jpg" width="150" alt="Stenciled Velvet"><br>stencilled dragonfly velvet 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>
