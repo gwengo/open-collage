@@ -15,7 +15,7 @@ It started as the working library for [Gwen Goins](https://gwenisgoing.xyz)'s co
 - **Make collages.** Drag the PNGs into Photoshop, Procreate, Figma, Canva, InDesign or any tool that layers images. They have transparent backgrounds, so there is nothing to mask.
 - **Print.** Most cutouts are 2,000 to 4,000px on the long edge, and none in the library are under 1,000px. That is enough for zines, posters, risograph layers and screen printing positives.
 - **Use them in code.** [`index.json`](index.json) lists every asset with its size, colours, tags, source and credit line. Raw file links work in p5.js, three.js, TouchDesigner and anything else that loads images from a URL.
-- **Sell what you make.** Almost everything is public domain or CC0, which allows commercial use. The few exceptions are marked on each asset (see below).
+- **Sell what you make.** Everything here is public domain or CC0 today, which allows commercial use. Each asset names its own license, so check it there (see below).
 - **Trace where an image came from.** Every cutout links back to the object's page at the museum or archive that holds it.
 
 ### Open Collage Studio
@@ -116,7 +116,7 @@ Images retain the rights and license terms associated with their original source
 
 Downloading, modifying, cutting out or contributing an image does not change its underlying license. A public domain source stays public domain. A CC BY source still needs its credit line. A CC BY-SA source still carries ShareAlike, so adaptations of it must be shared under the same terms. Nothing found elsewhere is ever relicensed as CC BY 4.0.
 
-As of December 31, 2026, 671 cutouts are CC0, 18 are public domain (Public Domain Mark) and 1 is CC BY-SA 2.0 (`photograph-turquoise-01`). Credit is never required for the first two, but the `attribution` field gives a credit line if you want to use one, and museums appreciate it.
+As of January 1, 2027, 770 cutouts are CC0 and 18 are public domain (Public Domain Mark). Credit is never required for either, but the `attribution` field gives a credit line if you want to use one, and museums appreciate it.
 
 If you think something here shouldn't be, open an issue and it comes down while we check.
 
