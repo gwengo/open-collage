@@ -16,6 +16,7 @@ This is Gwen Goins's cutout library for her collage practice. Library first, com
 - Never push to `main`. Work on a branch and open a pull request with a contact sheet (`tools/contact_sheet.py`).
 - Before a PR, run `python3 tools/validate.py --fix-dims`, then `python3 tools/build_index.py`, then `python3 tools/build_browse.py`, and commit all the outputs.
 - `browse/` is generated: cutouts grouped by kind of thing, with thumbnails. Never edit it by hand. Groups live in `library/browse_groups.json`, matched on `subject` and `tags`, so give every asset plain tags for what it shows (bird, insect, tool, textile).
+- The library page (`site/index.html`, built by `tools/build_site.py`) and the group zips (`tools/build_zips.py`) are published by `.github/workflows/publish.yml` when `main` changes. A harvest doesn't need to build or commit them.
 
 ## Cutting
 

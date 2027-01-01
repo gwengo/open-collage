@@ -20,3 +20,7 @@ jobs:
           git diff --exit-code index.json
       - name: browse pages are up to date
         run: python3 tools/build_browse.py --check
+      - name: library page and zips build
+        run: |
+          python3 tools/build_site.py --out /tmp/site --limit 40
+          python3 tools/build_zips.py --out /tmp/zips --only eyes-and-hands
