@@ -25,7 +25,7 @@ from library import LIB, ROOT, in_auto_pool, read_rows  # noqa: E402
 OUT = ROOT / "browse"
 GROUPS = LIB / "browse_groups.json"
 RULE_KEYS = {"types", "subject", "tags", "not"}
-LOOK = 1  # raise this after changing how thumbnails or sheets are drawn
+LOOK = 2  # raise this after changing how thumbnails or sheets are drawn
 THUMB, COLS = 300, 5
 SHEET_CELL, SHEET_COLS = 220, 8
 
