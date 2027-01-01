@@ -1,0 +1,49 @@
+name: publish library page and zips
+on:
+  push:
+    branches: [main]
+    paths: ["open/**", "curated/**", "library/**", "browse/**", "site/**", "tools/**", ".github/workflows/publish.yml"]
+  workflow_dispatch:
+concurrency:
+  group: publish
+  cancel-in-progress: true
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow numpy
+      - run: python3 tools/build_site.py --out _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+  zips:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: python3 tools/build_zips.py --out _zips
+      - name: attach the zips to the "groups" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes="One zip for each kind of thing, with full size PNGs and a credits file. Rebuilt whenever the library changes."
+          gh release view groups >/dev/null 2>&1 || gh release create groups --title "Cutouts by group" --notes "$notes"
+          gh release upload groups _zips/*.zip --clobber
