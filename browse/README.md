@@ -2,7 +2,7 @@
 
 # Browse by kind of thing
 
-All 789 cutouts in the library, grouped by what they show. A cutout can be in more than one group: a gold beetle pendant is under insects and under jewellery.
+All 788 cutouts in the library, grouped by what they show. A cutout can be in more than one group: a gold beetle pendant is under insects and under jewellery.
 
 <table>
 <tr>
@@ -14,7 +14,7 @@ All 789 cutouts in the library, grouped by what they show. A cutout can be in mo
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="leaves-and-fruit.md"><img src="thumbs/natural-history-flowering-branch-01.jpg" width="64" alt=""><img src="thumbs/photograph-feverfew-leaf-01.jpg" width="64" alt=""><br><img src="thumbs/drawing-flowering-plant-01.jpg" width="64" alt=""><img src="thumbs/photograph-root-01.jpg" width="64" alt=""><br>Leaves, branches and fruit</a><br><sub>49</sub></td>
-<td align="center" valign="top" width="20%"><a href="shells-and-minerals.md"><img src="thumbs/photograph-coral-01.jpg" width="64" alt=""><img src="thumbs/photograph-mineral-02.jpg" width="64" alt=""><br><img src="thumbs/photograph-cone-shell-with-red-pigment-01.jpg" width="64" alt=""><img src="thumbs/photograph-shell-02.jpg" width="64" alt=""><br>Shells, coral, minerals and fossils</a><br><sub>38</sub></td>
+<td align="center" valign="top" width="20%"><a href="shells-and-minerals.md"><img src="thumbs/photograph-coral-01.jpg" width="64" alt=""><img src="thumbs/photograph-mineral-01.jpg" width="64" alt=""><br><img src="thumbs/photograph-cone-shell-with-red-pigment-01.jpg" width="64" alt=""><img src="thumbs/photograph-shell-01.jpg" width="64" alt=""><br>Shells, coral, minerals and fossils</a><br><sub>37</sub></td>
 <td align="center" valign="top" width="20%"><a href="cosmic.md"><img src="thumbs/watercolor-star-of-bethlehem-coverlet-01.jpg" width="64" alt=""><img src="thumbs/photograph-half-moon-01.jpg" width="64" alt=""><br><img src="thumbs/watercolor-star-of-bethlehem-quilt-01.jpg" width="64" alt=""><img src="thumbs/photograph-phoenix-star-tile-01.jpg" width="64" alt=""><br>Moons, planets and stars</a><br><sub>37</sub></td>
 <td align="center" valign="top" width="20%"><a href="water-and-sky.md"><img src="thumbs/natural-history-catfish-01.jpg" width="64" alt=""><img src="thumbs/photograph-great-wave-furoshiki-01.jpg" width="64" alt=""><br><img src="thumbs/photograph-phoenix-star-tile-01.jpg" width="64" alt=""><img src="thumbs/watercolor-weather-vane-03.jpg" width="64" alt=""><br>Water, waves and clouds</a><br><sub>17</sub></td>
 <td align="center" valign="top" width="20%"><a href="eyes-and-hands.md"><img src="thumbs/photograph-faience-fist-amulet-01.jpg" width="64" alt=""><img src="thumbs/photograph-lover-eye-brooch-02.jpg" width="64" alt=""><br><img src="thumbs/photograph-gauntlet-01.jpg" width="64" alt=""><img src="thumbs/photograph-glass-eye-inlay-01.jpg" width="64" alt=""><br>Eyes and hands</a><br><sub>10</sub></td>
