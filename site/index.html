@@ -41,6 +41,8 @@ nav [aria-pressed=true]{background:var(--ink);color:var(--paper)}nav [aria-press
 .status b{font-size:20px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;line-height:1.25;border:1px solid var(--ink);background:none;text-decoration:none;font-weight:600}
 .btn.go{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.make{margin-top:16px;background:var(--mint);border-color:var(--mint);color:var(--ink)}
+header :focus-visible{outline-color:#fff}
 .btn:disabled{opacity:.6;cursor:default}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px 10px;list-style:none;margin:0;padding:0}
 #grid button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
@@ -73,7 +75,8 @@ footer p{max-width:70ch;margin:0 0 8px}
 </head>
 <body>
 <header><div class="wrap"><h1>Open Collage</h1>
-<p>Free cutouts for collage, taken from images that are CC0 or in the public domain. Every one is a transparent PNG, and every one links back to the real object.</p></div></header>
+<p>Free cutouts for collage, taken from images that are CC0 or in the public domain. Every one is a transparent PNG, and every one links back to the real object.</p>
+<a class="btn make" href="https://collage.gwenisgoing.xyz/">Make a collage in Half-Found Things</a></div></header>
 <div class="bar"><div class="wrap" role="search">
   <input id="q" type="search" autocomplete="off" placeholder="Search: moth, lace, Redouté, brass" aria-label="Search the cutouts">
   <select id="kindSel" aria-label="Kind of thing"></select>
