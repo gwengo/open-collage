@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Collage library</title>
+<meta name="description" content="Free cutouts for collage from public domain and openly licensed museum images. Search, filter by kind, colour and look, and download transparent PNGs.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* The page is the same paper as the thumbnails, so the cutouts lie loose on it. */
+:root{color-scheme:light;--paper:#e9e2d2;--deep:#dcd3bf;--ink:#1a1917;--dim:#5c564a;--line:#c3b9a2;--acc:#c23a1f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1400px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 18px}
+h1{font-size:clamp(34px,6vw,60px);line-height:1;letter-spacing:-.03em;font-weight:800;margin:0}
+header p{margin:10px 0 0;max-width:62ch}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#q{flex:1 1 260px;min-height:48px;border:2px solid var(--ink);background:#f6f1e6;border-radius:0;padding:0 14px}
+select{min-height:48px;border:1px solid var(--line);background:var(--paper);border-radius:0;padding:0 10px;flex:0 1 auto}
+.cols{display:flex;gap:2px;flex-wrap:wrap}
+.cols button{width:44px;height:44px;padding:0;border:0;background:none;display:grid;place-items:center}
+.cols i{width:26px;height:26px;border-radius:50%;border:1px solid #0004;display:block}
+.cols [aria-pressed=true] i{outline:3px solid var(--ink);outline-offset:3px}
+.cols button:disabled{opacity:.25;cursor:default}
+.body{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;padding-top:20px;padding-bottom:60px}
+nav ul{list-style:none;margin:0;padding:0}
+nav button{display:flex;gap:8px;width:100%;min-height:36px;align-items:center;padding:3px 8px;border:0;background:none;text-align:left;line-height:1.25}
+nav span{flex:1}
+nav i{font-style:normal;color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+nav button:hover{background:var(--deep)}
+nav [aria-pressed=true]{background:var(--ink);color:var(--paper)}nav [aria-pressed=true] i{color:inherit}
+.status{display:flex;gap:10px 18px;flex-wrap:wrap;align-items:center;min-height:44px;margin-bottom:10px}
+.status b{font-size:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;line-height:1.25;border:1px solid var(--ink);background:none;text-decoration:none;font-weight:600}
+.btn.go{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:disabled{opacity:.6;cursor:default}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px 10px;list-style:none;margin:0;padding:0}
+#grid button{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+#grid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;transition:transform .15s}
+#grid button:hover img{transform:scale(1.05) rotate(-1deg)}
+#grid span{display:block;font-size:14px;line-height:1.25;padding:2px 4px 0;text-transform:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+dialog{border:0;padding:0;width:min(980px,100% - 24px);max-width:none;max-height:calc(100dvh - 24px);background:#f6f1e6;color:var(--ink);overflow:auto}
+dialog::backdrop{background:#1a1917b3}
+.one{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.pic{background:var(--paper);display:grid;place-items:center;padding:20px;min-height:300px}
+.pic img{max-width:100%;max-height:70vh;min-width:min(260px,100%);object-fit:contain}
+.txt{padding:18px 22px 24px}
+.txt h2{font-size:26px;line-height:1.1;margin:0 0 6px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.txt p{margin:0 0 12px}
+.top{display:flex;justify-content:flex-end;gap:6px;margin:0 -8px 10px 0}
+.top button{min-width:44px;min-height:44px;border:0;background:none;font-weight:600;padding:0 10px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:15px;margin:16px 0}
+dt{color:var(--dim)}dd{margin:0;overflow-wrap:anywhere}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:15px}
+footer p{max-width:70ch;margin:0 0 8px}
+#kindSel{display:none}
+@media(max-width:820px){
+ .body{display:block;padding-top:12px}nav{display:none}#kindSel{display:block;flex:1 1 100%}
+ .bar{position:static}.bar select{flex:1 1 130px}#grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+ .one{display:block}.pic{min-height:0;padding:14px}.pic img{max-height:42vh}.cols button{width:38px}
+}
+@media(prefers-reduced-motion:reduce){#grid img{transition:none}#grid button:hover img{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Open Collage</h1>
+<p>Free cutouts for collage, taken from museum images that are in the public domain or openly licensed. Every one is a transparent PNG, and every one links back to the real object.</p></div></header>
+<div class="bar"><div class="wrap" role="search">
+  <input id="q" type="search" autocomplete="off" placeholder="Search: moth, lace, Redouté, brass" aria-label="Search the cutouts">
+  <select id="kindSel" aria-label="Kind of thing"></select>
+  <select id="look" aria-label="Look"></select>
+  <select id="sort" aria-label="Order"><option value="">By kind</option><option value="new">Newest first</option><option value="big">Largest first</option></select>
+  <div class="cols" id="cols" role="group" aria-label="Colour"></div>
+</div></div>
+<div class="wrap body">
+  <nav aria-label="Kind of thing"><ul id="kinds"></ul></nav>
+  <main>
+    <div class="status" id="status" aria-live="polite">Loading the library…</div>
+    <ul id="grid"></ul>
+  </main>
+</div>
+<footer><div class="wrap"><p>Nearly everything here is CC0 or public domain, so you can use it for anything, including work you sell. The few ShareAlike cutouts are marked, and work that adapts them has to be shared under the same terms.</p>
+<p><a href="https://github.com/gwengo/open-collage">The library on GitHub</a> has the full records, the rights checks and how to contribute.</p></div></footer>
+<dialog id="one" aria-labelledby="oT"><div class="one"><div class="pic"><img id="oI" alt=""></div><div class="txt">
+  <div class="top"><button id="prev" aria-label="Previous cutout">←</button><button id="next" aria-label="Next cutout">→</button><button id="shut">Close</button></div>
+  <h2 id="oT"></h2><p id="oM"></p>
+  <div class="acts"><button class="btn go" id="oD"></button><button class="btn" id="oC">Copy credit</button><button class="btn" id="oL">Copy image link</button></div>
+  <dl id="oF"></dl>
+</div></div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+const COL={red:'#c8362b',orange:'#e08a2e',yellow:'#e6c93c',green:'#4f8a4a',blue:'#3767b0',purple:'#7a4fa0',pink:'#e39aae',brown:'#7d5636',black:'#1d1c1b',grey:'#8d8c89',white:'#fbf9f4'};
+const LOOK={photograph:'Photograph','natural-history':'Natural history',watercolor:'Watercolour',engraving:'Engraving',drawing:'Drawing',vernacular:'Ephemera',medieval:'Medieval'};
+const LIC={'CC0-1.0':'CC0, free for any use','PDM-1.0':'Public domain'};
+const mb=b=>b>=1e6?(b/1e6).toFixed(b<1e7?1:0)+' MB':Math.ceil(b/1e3)+' KB';
+const plain=t=>(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/-/g,' ');
+const SAME={grey:'gray',jewelry:'jewellery',watercolour:'watercolor',colour:'color'};
+let L,f={q:'',kind:'',colour:'',look:'',sort:''},list=[],shown=0,cur=-1;
+
+function hits(c,skip){
+  if(skip!=='kind'&&f.kind&&!c.groups.includes(f.kind))return false;
+  if(skip!=='colour'&&f.colour&&!c.colours.includes(f.colour))return false;
+  if(skip!=='look'&&f.look&&c.style!==f.look)return false;
+  return plain(f.q).split(/\s+/).filter(Boolean).every(w=>[w,SAME[w],w.length>3&&w.replace(/ies$/,'y'),w.length>3&&w.replace(/es$/,''),w.length>3&&w.replace(/s$/,'')].some(v=>v&&c.hay.includes(' '+v)));
+}
+const count=(key,test)=>L.items.filter(c=>hits(c,key)&&test(c)).length;
+function set(k,v){f[k]=v;show()}
+function show(){
+  const any=count('kind',()=>true);
+  $('kinds').textContent='';$('kindSel').textContent='';
+  for(const g of[{slug:'',name:'Everything'},...L.groups]){
+    const n=g.slug?count('kind',c=>c.groups.includes(g.slug)):any;if(!n&&f.kind!==g.slug)continue;
+    const li=el('li'),b=el('button');b.append(el('span','',g.name),el('i','',n));b.setAttribute('aria-pressed',f.kind===g.slug);b.onclick=()=>set('kind',g.slug);li.append(b);$('kinds').append(li);
+    const o=el('option','',`${g.name} (${n})`);o.value=g.slug;$('kindSel').append(o)}
+  $('kindSel').value=f.kind;
+  $('look').textContent='';for(const[k,n]of[['','Any look'],...Object.entries(LOOK)]){const m=k?count('look',c=>c.style===k):1;if(!m&&f.look!==k)continue;const o=el('option','',k?`${n} (${m})`:n);o.value=k;$('look').append(o)}$('look').value=f.look;
+  for(const b of $('cols').children){const k=b.dataset.k,n=count('colour',c=>c.colours.includes(k));b.disabled=!n&&f.colour!==k;b.title=`${k}, ${n}`;b.setAttribute('aria-label',`${k}, ${n} cutouts`);b.setAttribute('aria-pressed',f.colour===k)}
+  $('sort').value=f.sort;
+  list=L.items.filter(c=>hits(c));
+  if(f.sort==='new')list.sort((a,b)=>(b.added||'').localeCompare(a.added||''));else if(f.sort==='big')list.sort((a,b)=>Math.max(b.w,b.h)-Math.max(a.w,a.h));
+  const s=$('status');s.textContent='';
+  s.append(el('b','',list.length?`${list.length} cutout${list.length>1?'s':''}`:'Nothing matches'));
+  if(!list.length)s.append(el('span','','Try fewer filters or another word.'));
+  if(f.q||f.kind||f.colour||f.look){const b=el('button','btn','Clear');b.onclick=()=>{f={...f,q:'',kind:'',colour:'',look:''};$('q').value='';show()};s.append(b)}
+  const g=L.groups.find(g=>g.slug===f.kind);
+  if(g){const a=el('a','btn',`Download all ${L.items.filter(c=>c.groups.includes(g.slug)).length} in ${g.name} (zip, ${mb(g.bytes)})`);a.href=`${L.zips}open-collage-${g.slug}.zip`;s.append(a)}
+  $('grid').textContent='';shown=0;more();
+  const p=new URLSearchParams(Object.entries(f).filter(e=>e[1]));history.replaceState(null,'',location.pathname+(p+''?'?'+p:'')+location.hash);
+}
+function more(){
+  const end=Math.min(list.length,shown+80);
+  for(;shown<end;shown++){const c=list[shown],i=shown,li=el('li'),b=el('button'),im=el('img');
+    im.src=`thumbs/${encodeURIComponent(c.id)}.jpg`;im.alt='';im.loading='lazy';im.width=im.height=300;
+    b.append(im,el('span','',c.subject+(c.sharealike?' (ShareAlike)':'')));b.title=c.title;b.onclick=()=>open(i);li.append(b);$('grid').append(li)}
+}
+function open(i){
+  cur=i;const c=list[i],url=L.raw+c.path;
+  const im=$('oI');im.src=`thumbs/${encodeURIComponent(c.id)}.jpg`;im.alt=c.title;
+  const big=new Image();big.onload=()=>{if(list[cur]===c&&$('one').open)im.src=url};big.src=url;   // the small picture stands in until the real one arrives
+  $('oT').textContent=c.title;$('oM').textContent=[c.maker,c.date].filter(Boolean).join(', ');
+  $('oD').textContent=`Download PNG (${mb(c.bytes)})`;$('oD').disabled=false;
+  const d=$('oF');d.textContent='';const row=(k,v)=>{if(!v)return;const x=el('dd');x.append(v);d.append(el('dt','',k),x)};
+  row('Made of',c.medium);
+  if(/^https:\/\//.test(c.url||'')){const a=el('a','',c.from);a.href=c.url;a.target='_blank';a.rel='noopener';row('From',a)}else row('From',c.from);
+  row('Use',LIC[c.licence]||c.licence+(c.sharealike?', share adaptations under the same terms':', credit needed'));row('Credit',c.credit);row('Size',`${c.w} × ${c.h} pixels`);row('File',c.path.split('/').pop());
+  $('prev').disabled=!i;$('next').disabled=i===list.length-1;
+  history.replaceState(null,'',location.pathname+location.search+'#'+c.id);
+  if(!$('one').open)$('one').showModal();$('one').scrollTop=0;
+}
+const copy=async(b,t)=>{const was=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Copy blocked'}setTimeout(()=>b.textContent=was,1400)};
+$('oD').onclick=async()=>{const c=list[cur],b=$('oD'),was=b.textContent;b.disabled=true;b.textContent='Downloading…';
+  try{const r=await fetch(L.raw+c.path);if(!r.ok)throw 0;const a=el('a');a.href=URL.createObjectURL(await r.blob());a.download=c.path.split('/').pop();a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);if(list[cur]===c)b.textContent='Downloaded'}
+  catch(e){location.href=L.raw+c.path}
+  setTimeout(()=>{if(list[cur]===c){b.textContent=was;b.disabled=false}},1400)};
+$('oC').onclick=()=>{const c=list[cur];copy($('oC'),[`${c.title}${c.maker?', '+c.maker:''}${c.date?', '+c.date:''}`,c.credit||c.from,LIC[c.licence]?c.licence:`${c.licence}`,c.url].filter(Boolean).join('. '))};
+$('oL').onclick=()=>copy($('oL'),L.raw+list[cur].path);
+$('shut').onclick=()=>$('one').close();$('prev').onclick=()=>open(cur-1);
+$('next').onclick=()=>open(cur+1);
+$('one').onclick=e=>{if(e.target===$('one'))$('one').close()};
+$('one').addEventListener('close',()=>history.replaceState(null,'',location.pathname+location.search));
+$('one').onkeydown=e=>{if(e.key==='ArrowLeft'&&cur>0)open(cur-1);if(e.key==='ArrowRight'&&cur<list.length-1)open(cur+1)};
+$('q').oninput=e=>set('q',e.target.value);$('look').onchange=e=>set('look',e.target.value);$('kindSel').onchange=e=>set('kind',e.target.value);$('sort').onchange=e=>set('sort',e.target.value);
+for(const[k,v]of Object.entries(COL)){const b=el('button'),i=el('i');i.style.background=v;b.dataset.k=k;b.append(i);b.onclick=()=>set('colour',f.colour===k?'':k);$('cols').append(b)}
+addEventListener('scroll',()=>{if(L&&shown<list.length&&innerHeight+scrollY>document.documentElement.scrollHeight-900)more()},{passive:true});
+(async()=>{
+  try{L=await(await fetch('library.json')).json()}catch(e){$('status').textContent='The library did not load. Reload to try again.';return}
+  const name=Object.fromEntries(L.groups.map(g=>[g.slug,g.name]));
+  const order=Object.fromEntries(L.groups.map((g,i)=>[g.slug,i]));
+  for(const c of L.items)c.hay=' '+plain([c.title,c.maker,c.date,c.medium,c.subject,c.tags,c.from,c.style,...c.groups.map(g=>name[g]),...c.colours].join(' '));
+  L.items.sort((a,b)=>order[a.groups[0]]-order[b.groups[0]]);
+  const p=new URLSearchParams(location.search);for(const k in f)f[k]=p.get(k)||'';
+  if(!name[f.kind])f.kind='';if(!COL[f.colour])f.colour='';if(!LOOK[f.look])f.look='';$('q').value=f.q;
+  const at=decodeURIComponent(location.hash.slice(1));show();
+  if(at){let i=list.findIndex(c=>c.id===at);if(i<0){f={q:'',kind:'',colour:'',look:'',sort:''};$('q').value='';show();i=list.findIndex(c=>c.id===at)}if(i>=0)open(i)}
+})();
+}
+</script>
+</body>
+</html>

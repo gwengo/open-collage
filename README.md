@@ -26,6 +26,8 @@ A browser tool for composing collages from this library, with torn paper edges, 
 
 ## What's here
 
+**[Search the library](https://gwengo.github.io/open-collage/)**: one page with search, filters for kind, colour and look, single downloads, and a zip for each group.
+
 **[Browse by kind of thing](browse/README.md)**: birds, insects, sea creatures, flowers, textiles, tools, lamps, moons and planets, eyes and hands, and more. Each page shows every cutout in that group as a thumbnail that links to the full size file, and each group also has a single contact sheet.
 
 They come from The Metropolitan Museum of Art, the Cleveland Museum of Art, the Art Institute of Chicago, the National Gallery of Art, the Smithsonian (National Museum of Natural History, Cooper Hewitt, National Museum of American History) and Wikimedia Commons (including Rijksmuseum, Getty and Biodiversity Heritage Library scans). The full list of allowed sources, and what each one's rights statement says, is in [SOURCES.md](SOURCES.md).
@@ -82,7 +84,7 @@ Public domain status covers copyright. It does not clear trademarks or the priva
 
 ## Use
 
-Download single files from GitHub, or clone everything:
+Download single files or a zip of a whole group from the [library page](https://gwengo.github.io/open-collage/). Each zip has the full size PNGs and a `credits.csv`. All the zips are also on the [groups release](https://github.com/gwengo/open-collage/releases/tag/groups). Or clone everything, which is about 3 GB:
 
 ```bash
 git clone https://github.com/gwengo/open-collage.git
@@ -126,7 +128,7 @@ Read [contributing.md](contributing.md) before submitting.
 
 The short version is a transparent PNG at least 1,500px on the long edge, named to convention, placed in the right folder under `open/`, with a filled-in row in `library/assets.csv`. Open a pull request with a short note about what you're adding and where it came from. Run `python3 tools/validate.py` first, because the same check runs on your pull request.
 
-The tools in [`tools/`](tools/) are the ones used to build the library: cutting (`cut.py`), adding assets with rights taken from the source (`ingest.py`, `commons.py`), checking (`validate.py`) making contact sheets (`contact_sheet.py`) and building the browse pages (`build_browse.py`).
+The tools in [`tools/`](tools/) are the ones used to build the library: cutting (`cut.py`), adding assets with rights taken from the source (`ingest.py`, `commons.py`), checking (`validate.py`) making contact sheets (`contact_sheet.py`) building the browse pages (`build_browse.py`), and building the library page and zips (`build_site.py`, `build_zips.py`).
 
 This archive is collective by design. If you have images that belong here, they belong here.
 
