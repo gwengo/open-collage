@@ -2,7 +2,7 @@
 
 # Shells, coral, minerals and fossils
 
-[All kinds](README.md) · 38 cutouts · [everything on one sheet](sheets/shells-and-minerals.jpg)
+[All kinds](README.md) · 37 cutouts · [everything on one sheet](sheets/shells-and-minerals.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -58,7 +58,6 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="../open/natural-history/natural-history-snail-01.png" title="Plate 61: Four Snails"><img src="thumbs/natural-history-snail-01.jpg" width="150" alt="Plate 61: Four Snails"><br>snail 01</a><br><sub>natural history</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-turquoise-01.png" title="Turquoise Cerillos Smithsonian"><img src="thumbs/photograph-turquoise-01.jpg" width="150" alt="Turquoise Cerillos Smithsonian"><br>turquoise 01</a><br><sub>photograph, ShareAlike</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/photograph/photograph-urchin-01.png" title="Goniocidaris (Petalocidaris) peltata"><img src="thumbs/photograph-urchin-01.jpg" width="150" alt="Goniocidaris (Petalocidaris) peltata"><br>urchin 01</a><br><sub>photograph</sub></td>
 </tr>
 </table>

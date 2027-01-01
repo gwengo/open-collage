@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open Collage library</title>
-<meta name="description" content="Free cutouts for collage from public domain and openly licensed museum images. Search, filter by kind, colour and look, and download transparent PNGs.">
+<meta name="description" content="Free cutouts for collage from CC0 and public domain images. Search, filter by kind, colour and look, and download transparent PNGs.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -72,7 +72,7 @@ footer p{max-width:70ch;margin:0 0 8px}
 </head>
 <body>
 <header><div class="wrap"><h1>Open Collage</h1>
-<p>Free cutouts for collage, taken from museum images that are in the public domain or openly licensed. Every one is a transparent PNG, and every one links back to the real object.</p></div></header>
+<p>Free cutouts for collage, taken from images that are CC0 or in the public domain. Every one is a transparent PNG, and every one links back to the real object.</p></div></header>
 <div class="bar"><div class="wrap" role="search">
   <input id="q" type="search" autocomplete="off" placeholder="Search: moth, lace, Redouté, brass" aria-label="Search the cutouts">
   <select id="kindSel" aria-label="Kind of thing"></select>
@@ -87,7 +87,7 @@ footer p{max-width:70ch;margin:0 0 8px}
     <ul id="grid"></ul>
   </main>
 </div>
-<footer><div class="wrap"><p>Nearly everything here is CC0 or public domain, so you can use it for anything, including work you sell. The few ShareAlike cutouts are marked, and work that adapts them has to be shared under the same terms.</p>
+<footer><div class="wrap"><p id="rights">Everything here is CC0 or public domain, so you can use it for anything, including work you sell.</p>
 <p><a href="https://github.com/gwengo/open-collage">The library on GitHub</a> has the full records, the rights checks and how to contribute.</p></div></footer>
 <dialog id="one" aria-labelledby="oT"><div class="one"><div class="pic"><img id="oI" alt=""></div><div class="txt">
   <div class="top"><button id="prev" aria-label="Previous cutout">←</button><button id="next" aria-label="Next cutout">→</button><button id="shut">Close</button></div>
@@ -176,6 +176,7 @@ addEventListener('scroll',()=>{if(L&&shown<list.length&&innerHeight+scrollY>docu
   const name=Object.fromEntries(L.groups.map(g=>[g.slug,g.name]));
   const order=Object.fromEntries(L.groups.map((g,i)=>[g.slug,i]));
   for(const c of L.items)c.hay=' '+plain([c.title,c.maker,c.date,c.medium,c.subject,c.tags,c.from,c.style,...c.groups.map(g=>name[g]),...c.colours].join(' '));
+  if(L.items.some(c=>!LIC[c.licence]))$('rights').textContent='Most of this is CC0 or public domain. A few cutouts carry another open licence. Each one shows its terms, so check before you use it.';
   L.items.sort((a,b)=>order[a.groups[0]]-order[b.groups[0]]);
   const p=new URLSearchParams(location.search);for(const k in f)f[k]=p.get(k)||'';
   if(!name[f.kind])f.kind='';if(!COL[f.colour])f.colour='';if(!LOOK[f.look])f.look='';$('q').value=f.q;
