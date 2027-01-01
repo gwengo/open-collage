@@ -16,9 +16,9 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from library import ROOT, read_rows  # noqa: E402
 
-PAPER = (233, 226, 210)
-INK = (28, 27, 26)
-BG = (246, 244, 239)
+PAPER = (228, 231, 240)
+INK = (20, 18, 46)
+BG = (246, 247, 251)
 
 
 def font(size):
@@ -41,7 +41,7 @@ def tile(path, cell, ground="split"):
     has_alpha = im.mode in ("RGBA", "LA") or "transparency" in im.info
     im = im.convert("RGBA")
     im.thumbnail((cell - 16, cell - 16), Image.LANCZOS)
-    t = split_ground(cell, cell) if (has_alpha and ground == "split") else Image.new("RGB", (cell, cell), (214, 211, 204))
+    t = split_ground(cell, cell) if (has_alpha and ground == "split") else Image.new("RGB", (cell, cell), (205, 209, 222))
     t.paste(im, ((cell - im.width) // 2, (cell - im.height) // 2), im)
     return t
 
