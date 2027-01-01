@@ -2,7 +2,7 @@
 
 # Animals and creatures
 
-[All kinds](README.md) · 43 cutouts · [everything on one sheet](sheets/animals.jpg)
+[All kinds](README.md) · 44 cutouts · [everything on one sheet](sheets/animals.jpg)
 
 Click a picture to open the full size transparent PNG, then use GitHub's download button.
 
@@ -61,9 +61,10 @@ Click a picture to open the full size transparent PNG, then use GitHub's downloa
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-feathered-tabard-01.png" title="Feathered Tabard (Open-sided Tunic)"><img src="thumbs/photograph-feathered-tabard-01.jpg" width="150" alt="Feathered Tabard (Open-sided Tunic)"><br>feathered tabard 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-turquoise-dragon-star-tile-01.png" title="Turquoise Glazed Star-Shaped Tile with a Dragon"><img src="thumbs/photograph-turquoise-dragon-star-tile-01.jpg" width="150" alt="Turquoise Glazed Star-Shaped Tile with a Dragon"><br>turquoise dragon star tile 01</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-faberge-turtle-01.png" title="Turtle Bell Push"><img src="thumbs/photograph-faberge-turtle-01.jpg" width="150" alt="Turtle Bell Push"><br>faberge turtle 01</a><br><sub>photograph</sub></td>
-<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-trotting-horse-weather-vane-01.png" title="Horse Weather Vane"><img src="thumbs/watercolor-trotting-horse-weather-vane-01.jpg" width="150" alt="Horse Weather Vane"><br>trotting horse weather vane 01</a><br><sub>watercolor</sub></td>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-leaping-stag-weather-vane-01.png" title="Deer Weather Vane"><img src="thumbs/watercolor-leaping-stag-weather-vane-01.jpg" width="150" alt="Deer Weather Vane"><br>leaping stag weather vane 01</a><br><sub>watercolor</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-trotting-horse-weather-vane-01.png" title="Horse Weather Vane"><img src="thumbs/watercolor-trotting-horse-weather-vane-01.jpg" width="150" alt="Horse Weather Vane"><br>trotting horse weather vane 01</a><br><sub>watercolor</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-vase-04.png" title="Amphora Vase"><img src="thumbs/photograph-vase-04.jpg" width="150" alt="Amphora Vase"><br>vase 04</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/photograph/photograph-vase-05.png" title="Frogs and Lily Pads (Grenouilles et Nénuphars) Vase"><img src="thumbs/photograph-vase-05.jpg" width="150" alt="Frogs and Lily Pads (Grenouilles et Nénuphars) Vase"><br>vase 05</a><br><sub>photograph</sub></td>
 <td align="center" valign="top" width="20%"><a href="../open/object/watercolor/watercolor-serpent-weathervane-01.png" title="Serpent Weather Vane"><img src="thumbs/watercolor-serpent-weathervane-01.jpg" width="150" alt="Serpent Weather Vane"><br>serpent weathervane 01</a><br><sub>watercolor</sub></td>
