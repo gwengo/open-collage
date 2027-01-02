@@ -116,7 +116,7 @@ Images retain the rights and license terms associated with their original source
 
 Downloading, modifying, cutting out or contributing an image does not change its underlying license. A public domain source stays public domain. A CC BY source still needs its credit line. A CC BY-SA source still carries ShareAlike, so adaptations of it must be shared under the same terms. Nothing found elsewhere is ever relicensed as CC BY 4.0.
 
-As of January 1, 2027, 770 cutouts are CC0 and 18 are public domain (Public Domain Mark). Credit is never required for either, but the `attribution` field gives a credit line if you want to use one, and museums appreciate it.
+As of January 1, 2027, 777 cutouts are CC0 and 18 are public domain (Public Domain Mark). Credit is never required for either, but the `attribution` field gives a credit line if you want to use one, and museums appreciate it.
 
 If you think something here shouldn't be, open an issue and it comes down while we check.
 
